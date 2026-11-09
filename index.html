@@ -3,15 +3,17 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Adien | AI/ML Developer</title>
-    <!-- Phosphor Icons (High Quality icons like Lovable) -->
+    <title>Rodrigo Donoso Yáñez | AI/ML Engineer</title>
+    <!-- Phosphor Icons -->
     <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <!-- Lucide Icons (shadcn/ui icon system) -->
+    <script src="https://unpkg.com/lucide@latest"></script>
     <link rel="stylesheet" href="styles/main.css">
 </head>
 <body>
     <nav>
         <div class="container nav-container">
-            <a href="index.html" class="logo">AI-Machine Learning Developer</a>
+            <a href="index.html" class="logo">RODRIGO DONOSO <span class="accent">/</span> <span style="color: var(--text-secondary); font-weight: 500; font-size: 0.95rem;">AI·ML ENGINEER</span></a>
             <ul class="nav-links">
                 <li><a href="index.html" class="active" data-i18n="nav_home">Home</a></li>
                 <li><a href="projects.html" data-i18n="nav_projects">Projects</a></li>
@@ -29,117 +31,356 @@
     </nav>
 
     <main class="container">
-        <!-- Hero Section -->
-        <section class="section hero" style="min-height: 80vh;">
-            <div class="split-50-50">
-                <div class="hero-content" style="max-width: 800px;">
-                    <h1 data-i18n="hero_title" style="font-size: clamp(3rem, 6vw, 4.5rem); margin-bottom: var(--space-lg);">Building <span class="gradient-text-subtle">Intelligent</span> Systems</h1>
-                    <p class="subtitle" data-i18n="hero_bio_p1" style="font-size: 1.25rem; max-width: 600px; margin-bottom: var(--space-md);">I am Adien, an AI/ML developer working at the intersection of data and possibility. My focus is on fine-tuning models for computer vision and building robust NLP pipelines.</p>
-                    <p class="subtitle" data-i18n="hero_bio_p2" style="font-size: 1.1rem; max-width: 600px; margin-bottom: var(--space-xl);">I believe the best solutions emerge when we listen first, then build with purpose, bringing curiosity and clarity to complex architectural challenges.</p>
+        <!-- Hero Section (Asymmetric 65/35 Engineering Layout) -->
+        <section class="section hero" style="min-height: auto; padding: var(--space-xl) 0; border-bottom: 1px solid var(--accent-border);">
+            <div class="hero-split-asymmetric">
+                <div class="hero-content">
+                    <div class="eng-kicker">
+                        <i data-lucide="terminal" style="width: 15px; height: 15px;"></i>
+                        <span>Production ML Systems, Industrial AI &amp; Agentic Systems</span>
+                    </div>
+                    <h1 data-i18n="hero_title" style="font-size: clamp(2.3rem, 4.2vw, 3.3rem); margin-bottom: var(--space-md); line-height: 1.15;">
+                        Engineering <span class="gradient-text-subtle">Production-Minded ML</span> &amp; Decision Systems
+                    </h1>
+                    <p class="subtitle" data-i18n="hero_bio_p1" style="font-size: 1.1rem; max-width: 640px; margin-bottom: var(--space-sm);">
+                        I work at the intersection of machine learning systems, enterprise data integration, and distributed observability—turning raw operational data into auditable, reliable AI solutions.
+                    </p>
+                    <p class="subtitle" data-i18n="hero_bio_p2" style="font-size: 1rem; max-width: 640px; margin-bottom: var(--space-md);">
+                        From evidence-first NLP feasibility and hybrid classification to multi-model decision governance, my focus stays on signal recoverability, contract-driven APIs, and measurable runtime performance.
+                    </p>
+
+                    <!-- Immediate Core Tech Stack Toolkit -->
+                    <div class="badges" style="margin-bottom: var(--space-lg); max-width: 640px;">
+                        <span class="badge" style="border-color: var(--accent-border-strong); color: var(--accent-primary);">Python</span>
+                        <span class="badge">scikit-learn</span>
+                        <span class="badge">PyTorch</span>
+                        <span class="badge">XGBoost</span>
+                        <span class="badge">DeBERTa / MiniLM</span>
+                        <span class="badge">spaCy NER</span>
+                        <span class="badge">OpenTelemetry</span>
+                        <span class="badge">Redis Streams</span>
+                        <span class="badge">Docker</span>
+                        <span class="badge">GCP / Vertex AI</span>
+                        <span class="badge">AWS SageMaker</span>
+                    </div>
                     
-                    <div class="hero-actions">
+                    <div class="hero-actions" style="flex-wrap: wrap; margin-bottom: var(--space-md);">
                         <a href="projects.html" class="btn btn-primary" data-i18n="btn_explore">Explore Projects</a>
                         <a href="resume.html" class="btn btn-outline" data-i18n="btn_resume">View Resume</a>
+                        <a href="Curriculum/Resume_Rodrigo_Donoso_AI_ML_2026_v2(Aug).pdf" target="_blank" class="btn btn-outline" style="padding: 0.75rem 1.1rem;">Resume PDF <i class="ph ph-download-simple" style="margin-left: 0.35rem;"></i></a>
+                    </div>
+
+                    <div style="display: flex; flex-wrap: wrap; gap: var(--space-md); font-size: 0.82rem; color: var(--text-secondary); text-transform: uppercase; letter-spacing: 0.05em;">
+                        <a href="https://github.com/AdienAspen" target="_blank" style="display: inline-flex; align-items: center; gap: 0.35rem;"><i class="ph ph-github-logo" style="color: var(--accent-primary);"></i> GitHub</a>
+                        <span>·</span>
+                        <a href="https://www.linkedin.com/in/rodrigo-donoso-ai-developer/" target="_blank" style="display: inline-flex; align-items: center; gap: 0.35rem;"><i class="ph ph-linkedin-logo" style="color: var(--accent-primary);"></i> LinkedIn</a>
+                        <span>·</span>
+                        <a href="#publications" style="display: inline-flex; align-items: center; gap: 0.35rem;"><i class="ph ph-article" style="color: var(--accent-primary);"></i> W&amp;B &amp; Medium Reports</a>
                     </div>
                 </div>
                 
-                <!-- Hero Abstract Image -->
-                <div class="hero-visual" style="display: flex; justify-content: center; align-items: center;">
-                    <img src="Images/hero_ai_matte.png" alt="AI Abstract Graphic" style="width: 100%; max-width: 500px; border-radius: var(--border-radius); border: 1px solid var(--accent-border); box-shadow: 0 20px 40px rgba(0,0,0,0.6);">
+                <!-- Compact & Proportional Hero Visual (35% column, scaled down, flat border) -->
+                <div class="hero-visual" style="display: flex; flex-direction: column; align-items: flex-end; justify-content: center;">
+                    <div style="width: 100%; max-width: 300px; border: 1px solid var(--accent-border); border-radius: var(--border-radius); background: var(--bg-surface); padding: 0.5rem;">
+                        <img src="Images/hero_ai_matte.png" alt="Systems Architecture Graphic" style="width: 100%; border-radius: 2px; display: block;">
+                        <div style="display: flex; justify-content: space-between; align-items: center; padding-top: 0.5rem; font-size: 0.72rem; color: var(--text-secondary); text-transform: uppercase; letter-spacing: 0.06em;">
+                            <span>SYS // ML · DATA · OTEL</span>
+                            <span style="color: var(--accent-primary);">2026</span>
+                        </div>
+                    </div>
                 </div>
             </div>
         </section>
 
         <!-- About Me Section -->
-        <section class="section" id="about">
-            <div class="split-50-50">
-                <div class="about-image" style="display: flex; justify-content: center;">
-                    <img src="Images/Image_2.png" alt="Adien Photo" style="width: 100%; max-width: 380px; border-radius: var(--border-radius); border: 1px solid var(--accent-border); box-shadow: 0 20px 40px rgba(0,0,0,0.5);">
+        <section class="section" id="about" style="padding: var(--space-xl) 0; border-bottom: 1px solid var(--accent-border);">
+            <div class="hero-split-asymmetric" style="grid-template-columns: 32% 68%;">
+                <div class="about-image" style="display: flex; justify-content: flex-start;">
+                    <div style="width: 100%; max-width: 310px; border: 1px solid var(--accent-border); border-radius: var(--border-radius); background: var(--bg-surface); padding: 0.5rem;">
+                        <img src="Images/2-.png" alt="Rodrigo Donoso Yáñez" style="width: 100%; border-radius: 2px; display: block;">
+                        <div style="display: flex; justify-content: space-between; align-items: center; padding-top: 0.5rem; font-size: 0.75rem; color: var(--text-secondary); text-transform: uppercase; letter-spacing: 0.05em;">
+                            <span>Rodrigo Donoso Yáñez</span>
+                            <span style="color: var(--accent-primary);">Santiago, CL</span>
+                        </div>
+                    </div>
                 </div>
                 <div class="about-content">
-                    <h2 style="font-size: 2.2rem; margin-bottom: var(--space-md);" data-i18n="sec_about">About Me</h2>
-                    <p style="color: var(--text-secondary); margin-bottom: var(--space-lg);" data-i18n="about_p1">I'm a passionate AI/ML emerging developer. In my short tenure as a newly IBM-ML-AI certified professional I have already been designing and deploying intelligent systems that effectively empower and positively contribute to stakeholders and market communities. My expertise spans the full machine learning lifecycle—from data preprocessing and model development to production deployment and monitoring. I thrive on solving complex problems and turning current trends topics by transforming my own research work into practical applications.</p>
+                    <div class="eng-kicker">
+                        <i data-lucide="user-check" style="width: 15px; height: 15px;"></i>
+                        <span>Engineering Profile</span>
+                    </div>
+                    <h2 style="font-size: 2rem; margin-bottom: var(--space-md);" data-i18n="sec_about">About Me</h2>
+                    <p style="color: var(--text-secondary); margin-bottom: var(--space-lg); font-size: 1rem;" data-i18n="about_p1">
+                        I am a Machine Learning / AI Engineer focused on production-minded ML systems, data quality, and AI-native engineering workflows. Recent work includes an enterprise SAP S/4HANA Plant Maintenance data-integration initiative for a Fortune 500 renewable-energy operator via SouthGeeks, an applied NLP feasibility study on unstructured maintenance records, an agentic anomaly-detection platform for distributed services, and a credit-approval decision platform combining specialized XGBoost models with auditable business rules. I bridge data science and software engineering to turn raw operational signals into reliable, traceable AI systems.
+                    </p>
                     
-                    <h4 style="margin-bottom: 1rem; color: var(--text-primary); text-transform: uppercase; font-size: 0.85rem;" data-i18n="core_tech">Core Tech Stack</h4>
+                    <h4 style="margin-bottom: 0.75rem; color: var(--text-primary); text-transform: uppercase; font-size: 0.82rem; letter-spacing: 0.06em;" data-i18n="core_tech">Core Engineering Harness</h4>
                     <div class="badges">
                         <span class="badge">Python</span>
-                        <span class="badge">XGBoost</span>
-                        <span class="badge">PyTorch</span>
                         <span class="badge">scikit-learn</span>
-                        <span class="badge">Pandas</span>
-                        <span class="badge">Feature Engineering</span>
-                        <span class="badge">Machine Learning Systems</span>
-                        <span class="badge">Decision Systems</span>
-                        <span class="badge">FastAPI</span>
+                        <span class="badge">PyTorch</span>
+                        <span class="badge">XGBoost</span>
+                        <span class="badge">NLP (DeBERTa / MiniLM / spaCy)</span>
+                        <span class="badge">Isolation Forest &amp; HDBSCAN</span>
+                        <span class="badge">OpenTelemetry</span>
+                        <span class="badge">Redis Streams</span>
+                        <span class="badge">Decision Systems (DMN / RHPAM)</span>
+                        <span class="badge">GCP &amp; AWS Workflows</span>
                         <span class="badge">Docker</span>
-                        <span class="badge">Linux</span>
+                        <span class="badge">Contract-Driven APIs</span>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- Recent Achievements -->
-        <section class="section" id="achievements">
-            <h2 style="font-size: 2.2rem; margin-bottom: var(--space-xl); text-align: center;" data-i18n="sec_achievements">Recent Achievements</h2>
-            <div class="split-50-50" style="row-gap: var(--space-lg); column-gap: var(--space-lg);">
-                <div class="matte-card">
-                    <i class="ph ph-medal" style="font-size: 2rem; color: var(--accent-primary); margin-bottom: var(--space-md);"></i>
-                    <h3 data-i18n="ach_1_title" style="font-size: 1.1rem; margin-bottom: var(--space-sm);">AI Decision Systems Architecture (2026)</h3>
-                    <p style="color: var(--text-secondary); font-size: 0.95rem;" data-i18n="ach_1_desc">Completed the impelmentation of an agentic credit risk decision platform integrating machine learning models, dynamic signals, and rule-based governance to produce explainable credit decisions.</p>
+        <!-- Recent Engineering Highlights (Flat 2x2 Matrix — Sister to Projects Page) -->
+        <section class="section" id="achievements" style="padding: var(--space-xl) 0;">
+            <div class="eng-section-bar" style="margin-bottom: var(--space-lg);">
+                <h2 style="font-size: 1.85rem;" data-i18n="sec_achievements">
+                    <i data-lucide="cpu" style="color: var(--accent-primary); width: 22px; height: 22px;"></i>
+                    Recent Engineering Highlights
+                </h2>
+                <span class="eng-section-tag">2025 – 2026 · Systems, Feasibility &amp; Governance</span>
+            </div>
+
+            <div class="eng-flat-2col">
+                <div class="eng-highlight-cell">
+                    <div>
+                        <div class="eng-period" style="margin-bottom: 0.4rem;">
+                            <i data-lucide="database" style="width: 15px; height: 15px;"></i>
+                            2026 · Enterprise SAP PM &amp; Applied NLP
+                        </div>
+                        <h3 data-i18n="ach_1_title" style="font-size: 1.2rem; margin-bottom: var(--space-sm);">Enterprise SAP PM Integration &amp; Applied NLP Feasibility</h3>
+                        <p style="color: var(--text-secondary); font-size: 0.95rem;" data-i18n="ach_1_desc">
+                            Designed the provenance-driven ML architecture (3-container Docker spec + BigQuery across Landing/QA/Production on GCP Agent Platform) to map a decade of contractor maintenance records into SAP S/4HANA PM, and conducted an independent NLP feasibility study raising catalog coverage from ~5% (lexical) to ~63% (semantic) via MiniLM clustering and blind 2-LLM evaluation (κ, AC1).
+                        </p>
+                    </div>
+                    <a href="projects.html#proj-nlp-feasibility" class="eng-link-btn" style="width: fit-content;">
+                        Inspect Case Studies <i data-lucide="arrow-right" style="width: 14px; height: 14px;"></i>
+                    </a>
                 </div>
-                <div class="matte-card">
-                    <i class="ph ph-book-open" style="font-size: 2rem; color: var(--accent-primary); margin-bottom: var(--space-md);"></i>
-                    <h3 data-i18n="ach_2_title" style="font-size: 1.1rem; margin-bottom: var(--space-sm);">Automated Essay Scoring System (AES)</h3>
-                    <p style="color: var(--text-secondary); font-size: 0.95rem;" data-i18n="ach_2_desc">Development of a two-phase NLP pipeline for IELTS writing evaluation, combining semantic feature extraction and fine-tuned language models to analyze coherence, grammar, and lexical richness.</p>
+
+                <div class="eng-highlight-cell">
+                    <div>
+                        <div class="eng-period" style="margin-bottom: 0.4rem;">
+                            <i data-lucide="activity" style="width: 15px; height: 15px;"></i>
+                            2026 · Distributed Observability &amp; Agentic AI
+                        </div>
+                        <h3 data-i18n="ach_2_title" style="font-size: 1.2rem; margin-bottom: var(--space-sm);">Agentic Observability &amp; Anomaly Detection Platform</h3>
+                        <p style="color: var(--text-secondary); font-size: 0.95rem;" data-i18n="ach_2_desc">
+                            Engineered an industrial-grade distributed telemetry POC integrating OpenTelemetry, Redis Streams O(1) trace lookups, Isolation Forest + HDBSCAN pipelines, and a Skills-First agentic reasoning layer—achieving 90% injected-incident recall and 75.6% precision (DLQ=0, 49 tests OK).
+                        </p>
+                    </div>
+                    <a href="projects.html#proj-agentic-observability" class="eng-link-btn" style="width: fit-content;">
+                        Inspect Architecture <i data-lucide="arrow-right" style="width: 14px; height: 14px;"></i>
+                    </a>
                 </div>
-                <div class="matte-card">
-                    <i class="ph ph-pencil-simple" style="font-size: 2rem; color: var(--accent-primary); margin-bottom: var(--space-md);"></i>
-                    <h3 data-i18n="ach_3_title" style="font-size: 1.1rem; margin-bottom: var(--space-sm);">Technical Publications</h3>
-                    <p style="color: var(--text-secondary); font-size: 0.95rem;" data-i18n="ach_3_desc">Published 2 new authored research-style engineering articles on machine learning systems, experimentation frameworks, and AI decision architectures, published on Medium and Weights & Biases.</p>
+
+                <div class="eng-highlight-cell">
+                    <div>
+                        <div class="eng-period" style="margin-bottom: 0.4rem;">
+                            <i data-lucide="shield-check" style="width: 15px; height: 15px;"></i>
+                            2026 · Financial Risk &amp; BRMS Governance
+                        </div>
+                        <h3 data-i18n="ach_3_title" style="font-size: 1.2rem; margin-bottom: var(--space-sm);">Governed Credit-Approval Decision Platform</h3>
+                        <p style="color: var(--text-secondary); font-size: 0.95rem;" data-i18n="ach_3_desc">
+                            Built a 3-model XGBoost decision engine (Default, Fraud, Payoff) with threshold calibration raising default recall from ~0.04% to 42.4% (ROC-AUC 0.674), coupled with a Red Hat RHPAM / DMN policy layer for auditable APPROVE / REVIEW / REJECT outcomes.
+                        </p>
+                    </div>
+                    <a href="projects.html#proj-credit-risk" class="eng-link-btn" style="width: fit-content;">
+                        Inspect Decision Engine <i data-lucide="arrow-right" style="width: 14px; height: 14px;"></i>
+                    </a>
                 </div>
-                <div class="matte-card">
-                    <i class="ph ph-code" style="font-size: 2rem; color: var(--accent-primary); margin-bottom: var(--space-md);"></i>
-                    <h3 data-i18n="ach_4_title" style="font-size: 1.1rem; margin-bottom: var(--space-sm);">Open Source & Engineering Contributions</h3>
-                    <p style="color: var(--text-secondary); font-size: 0.95rem;" data-i18n="ach_4_desc">Active contributor to open-source ecosystems including GitHub, Hugging Face, and Kaggle, with projects focused on ML systems, experimentation workflows, and AI infrastructure.</p>
+
+                <div class="eng-highlight-cell">
+                    <div>
+                        <div class="eng-period" style="margin-bottom: 0.4rem;">
+                            <i data-lucide="sparkles" style="width: 15px; height: 15px;"></i>
+                            2025 – 2026 · Multi-Task NLP &amp; Technical Writing
+                        </div>
+                        <h3 data-i18n="ach_4_title" style="font-size: 1.2rem; margin-bottom: var(--space-sm);">Multi-Task DeBERTa AES &amp; Engineering Publications</h3>
+                        <p style="color: var(--text-secondary); font-size: 0.95rem;" data-i18n="ach_4_desc">
+                            Delivered a 4-head DeBERTa-v3 IELTS scoring pipeline achieving up to 0.954 QWK (99.4% within ±1.0 band) on Vertex AI &amp; SageMaker, and authored technical reports and white papers on Medium and Weights &amp; Biases.
+                        </p>
+                    </div>
+                    <a href="projects.html#proj-ielts-aes" class="eng-link-btn" style="width: fit-content;">
+                        Inspect NLP Pipeline <i data-lucide="arrow-right" style="width: 14px; height: 14px;"></i>
+                    </a>
                 </div>
             </div>
         </section>
 
-        <!-- Publications -->
-        <section class="section" id="publications">
-            <h2 style="font-size: 2.2rem; margin-bottom: var(--space-xl); text-align: center;" data-i18n="sec_publications">Publications</h2>
-            <div style="display: flex; flex-direction: column; gap: var(--space-lg); max-width: 850px; margin: 0 auto;">
-                <article class="matte-card" style="display: flex; flex-direction: column; gap: var(--space-md);">
-                    <h3 data-i18n="pub_4_title" style="font-size: 1.25rem;">Experimentation Framework for Credit Risk Modeling (Mar, 2026)</h3>
-                    <p style="color: var(--text-secondary); font-size: 0.9rem; margin-bottom: -0.5rem;" data-i18n="pub_4_meta">Platform: Weights & Biases (W&B) | Focus: ML Experimentation, Feature Engineering, Model Evaluation, Risk Analytics</p>
-                    <p style="color: var(--text-secondary);" data-i18n="pub_4_desc">A technical report documenting the experimentation workflow behind risk modeling systems, including feature engineering strategies, synthetic data augmentation, and threshold optimization for decision-oriented machine learning.</p>
-                    <div style="margin-top: var(--space-sm);">
-                        <a href="https://wandb.ai/inglidesk-englishclass-institute/ielts-separated-optimized-v3/reports/Experimentation-Framework-for-Credit-Risk-Modeling--VmlldzoxNjE3OTM0Mw?accessToken=toc4vsjknu5qx4ggpesuqnwaei7r0s2byexg3qqu3rm2hfrp1gpxj1sbbedwkdjj" target="_blank" class="btn btn-outline" style="padding: 0.4rem 0.8rem; font-size: 0.75rem;" data-i18n="pub_link_report">Read Report <i class="ph ph-arrow-up-right" style="margin-left: 0.25rem;"></i></a>
+        <!-- Publications (Transversal Horizontal Bands — No Floating Boxes) -->
+        <section class="section" id="publications" style="padding-top: var(--space-md);">
+            <div class="eng-section-bar" style="margin-bottom: 0;">
+                <h2 style="font-size: 1.85rem;" data-i18n="sec_publications">
+                    <i data-lucide="book-open-check" style="color: var(--accent-primary); width: 22px; height: 22px;"></i>
+                    Publications &amp; Technical Reports
+                </h2>
+                <span class="eng-section-tag">White Papers · Weights &amp; Biases · Medium</span>
+            </div>
+
+            <div class="eng-pub-list">
+                <!-- Publication 5 (NEW MOST RECENT: FEASIBILITY WHITE PAPER — DUAL MIRROR W&B + MEDIUM) -->
+                <article class="eng-pub-row" id="pub-sap-feasibility-whitepaper">
+                    <div class="eng-pub-meta">
+                        <span class="eng-pub-date">Oct 2026</span>
+                        <span class="eng-pub-venue eng-pub-venue--highlight">
+                            <i data-lucide="bar-chart-3" style="width: 13px; height: 13px;"></i>
+                            W&amp;B Report
+                        </span>
+                        <span class="eng-pub-venue">
+                            <i data-lucide="book-open" style="width: 13px; height: 13px;"></i>
+                            Medium · White Paper
+                        </span>
+                    </div>
+                    <div class="eng-pub-body">
+                        <h3 style="font-size: 1.2rem;">Assessing ML Applicability for SAP S/4HANA PM Catalog Mapping (Oct, 2026)</h3>
+                        <span class="eng-pub-focus">Platform: Weights &amp; Biases &amp; Medium | Focus: Surrogate Ground Truth · MiniLM Semantic Clustering (~5% &rarr; ~63% Coverage) · Blind LLM Panel (κ, AC1)</span>
+                        <p style="color: var(--text-secondary); font-size: 0.93rem;">
+                            An empirical methodology and decision framework for prospecting ML signal in unlabeled operational text—triangulating three data structures, compressing ~10⁴ technician expressions, and separating genuine ML targets from deterministic configuration before committing to a modeling phase.
+                        </p>
+                    </div>
+                    <div class="eng-pub-action" style="display: flex; flex-direction: column; gap: 0.45rem; align-items: stretch;">
+                        <a href="https://forge.coreweave.com/wandb/inglidesk-englishclass-institute/ielts-separated-optimized-v3/reports/Assessing-ML-Applicability-for-SAP-S-4HANA-PM-Catalog-Mapping--VmlldzoxODI1OTI2Mw?accessToken=mz4r3h9twkbohibvlx1qgsnjywlwspavs216wdcfzexnovoqkvqyq1gblgza48ga" target="_blank" class="eng-link-btn eng-link-btn--highlight" style="justify-content: space-between;">
+                            <span>Read W&amp;B Report</span> <i data-lucide="arrow-up-right" style="width: 14px; height: 14px;"></i>
+                        </a>
+                        <a href="https://medium.com/@adien.aspen/assessing-ml-applicability-for-sap-s-4hana-pm-catalog-mapping-67514e3bcb6f" target="_blank" class="eng-link-btn" style="justify-content: space-between;">
+                            <span>Read on Medium</span> <i data-lucide="arrow-up-right" style="width: 14px; height: 14px;"></i>
+                        </a>
                     </div>
                 </article>
-                <article class="matte-card" style="display: flex; flex-direction: column; gap: var(--space-md);">
-                    <h3 data-i18n="pub_3_title" style="font-size: 1.25rem;">Designing an Agentic Credit Risk Platform (Mar, 2026)</h3>
-                    <p style="color: var(--text-secondary); font-size: 0.9rem; margin-bottom: -0.5rem;" data-i18n="pub_3_meta">Platform: Medium | Focus: AI Systems Architecture, Machine Learning, Decision Systems, Risk Modeling</p>
-                    <p style="color: var(--text-secondary);" data-i18n="pub_3_desc">A system design article exploring how machine learning models, dynamic signals, and rule-based governance can be integrated into a modular AI decision architecture for credit risk evaluation.</p>
-                    <div style="margin-top: var(--space-sm);">
-                        <a href="https://medium.com/@adien.aspen/designing-an-agentic-credit-risk-platform-c9595f7bd6a6" target="_blank" class="btn btn-outline" style="padding: 0.4rem 0.8rem; font-size: 0.75rem;" data-i18n="pub_link">Read Article <i class="ph ph-arrow-up-right" style="margin-left: 0.25rem;"></i></a>
+
+                <!-- Publication 4.5 (JUL 2026: OBSERVABILITY SYSTEMS IN THE AGE OF AI CODING — DUAL BUTTONS) -->
+                <article class="eng-pub-row" id="pub-observability-ai-coding">
+                    <div class="eng-pub-meta">
+                        <span class="eng-pub-date">Jul 2026</span>
+                        <span class="eng-pub-venue eng-pub-venue--highlight">
+                            <i data-lucide="book-open" style="width: 13px; height: 13px;"></i>
+                            Medium · Observability
+                        </span>
+                        <span class="eng-pub-venue">
+                            <i data-lucide="bar-chart-3" style="width: 13px; height: 13px;"></i>
+                            W&amp;B Report
+                        </span>
+                    </div>
+                    <div class="eng-pub-body">
+                        <h3 style="font-size: 1.2rem;">Observability Systems in the Age of AI Coding (Jul, 2026)</h3>
+                        <span class="eng-pub-focus">Platform: Medium &amp; Weights &amp; Biases | Focus: OpenTelemetry, Distributed Tracing, Unsupervised Anomaly Detection (Isolation Forest / HDBSCAN), Skills-First Agentic Reasoning</span>
+                        <p style="color: var(--text-secondary); font-size: 0.93rem;">
+                            An engineering analysis of how AI-accelerated software delivery reshapes runtime observability—detailing an event-driven architecture that couples OpenTelemetry instrumentation and Redis Streams with dual ML pipelines (Isolation Forest and HDBSCAN) and a governed, Skills-First agentic layer for auditable incident root-cause analysis.
+                        </p>
+                    </div>
+                    <div class="eng-pub-action" style="display: flex; flex-direction: column; gap: 0.45rem; align-items: stretch;">
+                        <a href="https://medium.com/@adien.aspen/observability-systems-in-the-age-of-ai-coding-9566a710aaa7" target="_blank" class="eng-link-btn eng-link-btn--highlight" style="justify-content: space-between;">
+                            <span>Read on Medium</span> <i data-lucide="arrow-up-right" style="width: 14px; height: 14px;"></i>
+                        </a>
+                        <a href="#wandb-observability-report" class="eng-link-btn" style="justify-content: space-between;" title="W&B Report link — ready for URL confirmation">
+                            <span>Read W&amp;B Report</span> <i data-lucide="arrow-up-right" style="width: 14px; height: 14px;"></i>
+                        </a>
                     </div>
                 </article>
-                <article class="matte-card" style="display: flex; flex-direction: column; gap: var(--space-md);">
-                    <h3 data-i18n="pub_2_title" style="font-size: 1.25rem;">Multi-Task Learning with DeBERTa: A Practical Guide (Oct, 2025)</h3>
-                    <p style="color: var(--text-secondary);" data-i18n="pub_2_desc">A comprehensive and detailed "Report" (W&B report-like) on implementing multi-task learning architectures using DeBERTa models, covering fine-tuning strategies, loss balancing, and evaluation metrics for complex NLP scenarios.</p>
-                    <div style="margin-top: var(--space-sm);">
-                        <a href="https://api.wandb.ai/links/inglidesk-englishclass-institute/70ut6aax" target="_blank" class="btn btn-outline" style="padding: 0.4rem 0.8rem; font-size: 0.75rem;" data-i18n="pub_link">Read Article <i class="ph ph-arrow-up-right" style="margin-left: 0.25rem;"></i></a>
+
+                <!-- Publication 4 -->
+                <article class="eng-pub-row">
+                    <div class="eng-pub-meta">
+                        <span class="eng-pub-date">Mar 2026</span>
+                        <span class="eng-pub-venue">
+                            <i data-lucide="bar-chart-3" style="width: 13px; height: 13px;"></i>
+                            Weights &amp; Biases (W&amp;B)
+                        </span>
+                    </div>
+                    <div class="eng-pub-body">
+                        <h3 data-i18n="pub_4_title" style="font-size: 1.2rem;">Experimentation Framework for Credit Risk Modeling (Mar, 2026)</h3>
+                        <span class="eng-pub-focus" data-i18n="pub_4_meta">Platform: Weights &amp; Biases (W&amp;B) | Focus: ML Experimentation, Feature Engineering, Model Evaluation, Risk Analytics</span>
+                        <p style="color: var(--text-secondary); font-size: 0.93rem;" data-i18n="pub_4_desc">
+                            A technical report documenting the experimentation workflow behind risk modeling systems, including feature engineering strategies, synthetic data augmentation, and threshold optimization for decision-oriented machine learning.
+                        </p>
+                    </div>
+                    <div class="eng-pub-action">
+                        <a href="https://wandb.ai/inglidesk-englishclass-institute/ielts-separated-optimized-v3/reports/Experimentation-Framework-for-Credit-Risk-Modeling--VmlldzoxNjE3OTM0Mw?accessToken=toc4vsjknu5qx4ggpesuqnwaei7r0s2byexg3qqu3rm2hfrp1gpxj1sbbedwkdjj" target="_blank" class="eng-link-btn" data-i18n="pub_link_report">
+                            Read Report <i class="ph ph-arrow-up-right" style="margin-left: 0.25rem;"></i>
+                        </a>
                     </div>
                 </article>
-                <article class="matte-card" style="display: flex; flex-direction: column; gap: var(--space-md);">
-                    <h3 data-i18n="pub_1_title" style="font-size: 1.25rem;">Deep Learning Optimization Techniques for NLP Tasks (Oct, 2025)</h3>
-                    <p style="color: var(--text-secondary);" data-i18n="pub_1_desc">An in-depth analysis of optimization strategies for transformer-based models, exploring adaptive learning rates, gradient clipping, and mixed precision training to enhance performance in natural language processing applications.</p>
-                    <div style="margin-top: var(--space-sm);">
-                        <a href="https://medium.com/@adien.aspen/bridging-human-and-machine-evaluation-via-two-phase-rubric-aligned-modeling-for-aes-e4fb82063c28" target="_blank" class="btn btn-outline" style="padding: 0.4rem 0.8rem; font-size: 0.75rem;" data-i18n="pub_link">Read Article <i class="ph ph-arrow-up-right" style="margin-left: 0.25rem;"></i></a>
+
+                <!-- Publication 3 -->
+                <article class="eng-pub-row">
+                    <div class="eng-pub-meta">
+                        <span class="eng-pub-date">Mar 2026</span>
+                        <span class="eng-pub-venue">
+                            <i data-lucide="book-open" style="width: 13px; height: 13px;"></i>
+                            Medium · Engineering
+                        </span>
+                    </div>
+                    <div class="eng-pub-body">
+                        <h3 data-i18n="pub_3_title" style="font-size: 1.2rem;">Designing an Agentic Credit Risk Platform (Mar, 2026)</h3>
+                        <span class="eng-pub-focus" data-i18n="pub_3_meta">Platform: Medium | Focus: AI Systems Architecture, Machine Learning, Decision Systems, Risk Modeling</span>
+                        <p style="color: var(--text-secondary); font-size: 0.93rem;" data-i18n="pub_3_desc">
+                            A system design article exploring how machine learning models, dynamic signals, and rule-based governance can be integrated into a modular AI decision architecture for credit risk evaluation.
+                        </p>
+                    </div>
+                    <div class="eng-pub-action">
+                        <a href="https://medium.com/@adien.aspen/designing-an-agentic-credit-risk-platform-c9595f7bd6a6" target="_blank" class="eng-link-btn" data-i18n="pub_link">
+                            Read Article <i class="ph ph-arrow-up-right" style="margin-left: 0.25rem;"></i>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Publication 2 -->
+                <article class="eng-pub-row">
+                    <div class="eng-pub-meta">
+                        <span class="eng-pub-date">Oct 2025</span>
+                        <span class="eng-pub-venue">
+                            <i data-lucide="bar-chart-3" style="width: 13px; height: 13px;"></i>
+                            Weights &amp; Biases (W&amp;B)
+                        </span>
+                    </div>
+                    <div class="eng-pub-body">
+                        <h3 data-i18n="pub_2_title" style="font-size: 1.2rem;">Multi-Task Learning with DeBERTa: A Practical Guide (Oct, 2025)</h3>
+                        <span class="eng-pub-focus">Platform: Weights &amp; Biases (W&amp;B) | Focus: Multi-Head Transformers, Loss Balancing, QWK Calibration</span>
+                        <p style="color: var(--text-secondary); font-size: 0.93rem;" data-i18n="pub_2_desc">
+                            A comprehensive and detailed W&amp;B report on implementing multi-task learning architectures using DeBERTa models, covering fine-tuning strategies, loss balancing, and evaluation metrics for complex NLP scenarios.
+                        </p>
+                    </div>
+                    <div class="eng-pub-action">
+                        <a href="https://api.wandb.ai/links/inglidesk-englishclass-institute/70ut6aax" target="_blank" class="eng-link-btn" data-i18n="pub_link_report">
+                            Read Report <i class="ph ph-arrow-up-right" style="margin-left: 0.25rem;"></i>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Publication 1 -->
+                <article class="eng-pub-row">
+                    <div class="eng-pub-meta">
+                        <span class="eng-pub-date">Oct 2025</span>
+                        <span class="eng-pub-venue">
+                            <i data-lucide="book-open" style="width: 13px; height: 13px;"></i>
+                            Medium · NLP
+                        </span>
+                    </div>
+                    <div class="eng-pub-body">
+                        <h3 data-i18n="pub_1_title" style="font-size: 1.2rem;">Deep Learning Optimization Techniques for NLP Tasks (Oct, 2025)</h3>
+                        <span class="eng-pub-focus">Platform: Medium | Focus: Transformer Fine-Tuning, Mixed Precision (AMP), Rubric-Aligned AES</span>
+                        <p style="color: var(--text-secondary); font-size: 0.93rem;" data-i18n="pub_1_desc">
+                            An in-depth analysis of optimization strategies for transformer-based models, exploring adaptive learning rates, gradient clipping, and mixed precision training to enhance performance in natural language processing applications.
+                        </p>
+                    </div>
+                    <div class="eng-pub-action">
+                        <a href="https://medium.com/@adien.aspen/bridging-human-and-machine-evaluation-via-two-phase-rubric-aligned-modeling-for-aes-e4fb82063c28" target="_blank" class="eng-link-btn" data-i18n="pub_link">
+                            Read Article <i class="ph ph-arrow-up-right" style="margin-left: 0.25rem;"></i>
+                        </a>
                     </div>
                 </article>
             </div>
+        </section>
+
+        <!-- Page Foot Quote: Marie Curie -->
+        <section class="eng-quote-section" aria-label="Epigraph">
+            <blockquote class="eng-quote-box">
+                <p class="eng-quote-text">&ldquo;Nothing in life is to be feared, it is only to be understood.&rdquo;</p>
+                <cite class="eng-quote-author" style="font-style: normal;">&mdash; Marie Curie</cite>
+            </blockquote>
         </section>
     </main>
 
@@ -161,7 +402,7 @@
         </div>
         <div class="footer-bottom">
             <div class="container" style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-                <p>&copy; 2026 Adien | AI/ML Developer</p>
+                <p>&copy; 2026 Rodrigo Donoso Yáñez | AI/ML Engineer</p>
                 <p data-i18n="footer_tagline">Building intelligent solutions for tomorrow</p>
             </div>
         </div>
@@ -169,5 +410,10 @@
 
     <script src="js/lang.js"></script>
     <script src="js/app.js"></script>
+    <script>
+        if (window.lucide) {
+            lucide.createIcons();
+        }
+    </script>
 </body>
 </html>

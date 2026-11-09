@@ -3,15 +3,17 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Projects | Adien</title>
-    <!-- Phosphor Icons -->
+    <title>Projects | Rodrigo Donoso Yáñez — AI/ML Engineer</title>
+    <!-- Phosphor Icons (Nav & Footer consistency) -->
     <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <!-- Lucide Icons (shadcn/ui icon system for engineering diagrams & specs) -->
+    <script src="https://unpkg.com/lucide@latest"></script>
     <link rel="stylesheet" href="styles/main.css">
 </head>
 <body>
     <nav>
         <div class="container nav-container">
-            <a href="index.html" class="logo">AI-Machine Learning Developer</a>
+            <a href="index.html" class="logo">RODRIGO DONOSO <span class="accent">/</span> <span style="color: var(--text-secondary); font-weight: 500; font-size: 0.95rem;">AI·ML ENGINEER</span></a>
             <ul class="nav-links">
                 <li><a href="index.html" data-i18n="nav_home">Home</a></li>
                 <li><a href="projects.html" class="active" data-i18n="nav_projects">Projects</a></li>
@@ -29,167 +31,630 @@
     </nav>
 
     <main class="container">
-        <section class="section">
-            <h2 style="font-size: 2.2rem; margin-bottom: var(--space-xl); text-align: center; color: var(--accent-primary);" data-i18n="proj_group_1">Agentic Credit Risk Platform</h2>
-            <div class="split-3-col" style="margin-bottom: var(--space-2xl);">
-                <!-- Card 1 -->
-                <article class="matte-card project-card">
-                    <div style="margin-bottom: var(--space-md); display: flex; align-items: center; gap: 0.5rem;">
-                        <i class="ph ph-gear-six" style="font-size: 1.5rem; color: var(--accent-primary);"></i>
-                        <span style="font-size: 0.8rem; text-transform: uppercase; letter-spacing: 1px; color: var(--accent-primary);">System Architecture</span>
-                    </div>
-                    <h3 data-i18n="proj_card_1_title" style="font-size: 1.25rem;">Agentic Credit Risk Decision System</h3>
-                    <p style="color: var(--text-secondary); margin-bottom: var(--space-lg); min-height: 80px;" data-i18n="proj_card_1_desc">Design of a modular AI decision platform integrating multiple risk models, dynamic signals, and a governance layer for explainable credit approval pipelines.</p>
-                    <div class="badges">
-                        <span class="badge">Python</span>
-                        <span class="badge">XGBoost</span>
-                        <span class="badge">FastAPI</span>
-                        <span class="badge">Decision Systems</span>
-                    </div>
-                </article>
+        <!-- Page Intro Header -->
+        <header class="eng-page-intro">
+            <div class="eng-kicker">
+                <i data-lucide="terminal" style="width: 16px; height: 16px;"></i>
+                <span>Systems Engineering & Applied ML Portfolio</span>
+            </div>
+            <h1 style="font-size: clamp(2.2rem, 4vw, 3.2rem); margin-bottom: var(--space-sm);">Production-Minded ML Systems & Case Studies</h1>
+            <p style="color: var(--text-secondary); max-width: 780px; font-size: 1.05rem;">
+                End-to-end engineering architectures, feasibility studies, and decision platforms spanning enterprise data integration, distributed observability, financial risk governance, and multi-task NLP.
+            </p>
+        </header>
 
-                <!-- Card 2 -->
-                <article class="matte-card project-card">
-                    <div style="margin-bottom: var(--space-md); display: flex; align-items: center; gap: 0.5rem;">
-                        <i class="ph ph-chart-line-up" style="font-size: 1.5rem; color: var(--accent-primary);"></i>
-                        <span style="font-size: 0.8rem; text-transform: uppercase; letter-spacing: 1px; color: var(--accent-primary);">Machine Learning</span>
-                    </div>
-                    <h3 data-i18n="proj_card_2_title" style="font-size: 1.25rem;">Credit Risk Modeling with Gradient Boosting</h3>
-                    <p style="color: var(--text-secondary); margin-bottom: var(--space-lg); min-height: 80px;" data-i18n="proj_card_2_desc">Development and experimentation of specialized risk models using gradient boosting techniques on structured financial datasets.</p>
-                    <div class="badges">
-                        <span class="badge">XGBoost</span>
-                        <span class="badge">Pandas</span>
-                        <span class="badge">Risk Modeling</span>
-                    </div>
-                </article>
-
-                <!-- Card 3 -->
-                <article class="matte-card project-card">
-                    <div style="margin-bottom: var(--space-md); display: flex; align-items: center; gap: 0.5rem;">
-                        <i class="ph ph-scroll" style="font-size: 1.5rem; color: var(--accent-primary);"></i>
-                        <span style="font-size: 0.8rem; text-transform: uppercase; letter-spacing: 1px; color: var(--accent-primary);">Decision Governance</span>
-                    </div>
-                    <h3 data-i18n="proj_card_3_title" style="font-size: 1.25rem;">BRMS Decision Governance with Red Hat PAM</h3>
-                    <p style="color: var(--text-secondary); margin-bottom: var(--space-lg); min-height: 80px;" data-i18n="proj_card_3_desc">Implementation of a rule-based decision governance layer using enterprise tools. Integrates model predictions with policy rules.</p>
-                    <div class="badges">
-                        <span class="badge">Red Hat PAM</span>
-                        <span class="badge">DMN</span>
-                        <span class="badge">Docker</span>
-                        <span class="badge">Decision Systems</span>
-                    </div>
-                </article>
-
-                <!-- Card 4 -->
-                <article class="matte-card project-card">
-                    <div style="margin-bottom: var(--space-md); display: flex; align-items: center; gap: 0.5rem;">
-                        <i class="ph ph-broadcast" style="font-size: 1.5rem; color: var(--accent-primary);"></i>
-                        <span style="font-size: 0.8rem; text-transform: uppercase; letter-spacing: 1px; color: var(--accent-primary);">Signal Engineering</span>
-                    </div>
-                    <h3 data-i18n="proj_card_4_title" style="font-size: 1.25rem;">Dynamic Risk Signal Integration</h3>
-                    <p style="color: var(--text-secondary); margin-bottom: var(--space-lg); min-height: 80px;" data-i18n="proj_card_4_desc">Design of contextual signal ingestion components that enrich credit decisions with dynamic indicators such as behavioral signals.</p>
-                    <div class="badges">
-                        <span class="badge">AI Architecture</span>
-                        <span class="badge">Signal Processing</span>
-                        <span class="badge">Feature Pipelines</span>
-                    </div>
-                </article>
+        <!-- ================================================================= -->
+        <!-- SECTION 1: MOST RECENT ENGINEERING WORK (2026)                    -->
+        <!-- ================================================================= -->
+        <section>
+            <div class="eng-section-bar">
+                <h2 style="font-size: 1.75rem;">
+                    <i data-lucide="Activity" style="color: var(--accent-primary); width: 22px; height: 22px;"></i>
+                    Most Recent Engineering Work
+                </h2>
+                <span class="eng-section-tag">2026 · Enterprise Integration, Applied NLP & Agentic Observability</span>
             </div>
 
-            <h2 style="font-size: 2.2rem; margin-bottom: var(--space-xl); text-align: center; color: var(--accent-primary);" data-i18n="proj_group_2">NLP System — IELTS Writing Evaluation</h2>
-            <div class="split-3-col">
-                <!-- Card 5 -->
-                <article class="matte-card project-card">
-                    <div style="margin-bottom: var(--space-md); display: flex; align-items: center; gap: 0.5rem;">
-                        <i class="ph ph-brain" style="font-size: 1.5rem; color: var(--accent-primary);"></i>
-                        <span style="font-size: 0.8rem; text-transform: uppercase; letter-spacing: 1px; color: var(--accent-primary);">NLP Pipeline</span>
+            <!-- PROJECT 1: APPLIED NLP FEASIBILITY STUDY (SEP - OCT 2026) -->
+            <article class="eng-project-row" id="proj-nlp-feasibility">
+                <div class="eng-meta-col">
+                    <div class="eng-meta-header">
+                        <span class="eng-period">
+                            <i data-lucide="calendar" style="width: 14px; height: 14px;"></i>
+                            Sep 2026 – Oct 2026 · Independent R&D
+                        </span>
+                        <h3 style="font-size: 1.4rem;">Applied NLP Feasibility Study — SAP PM Catalog Mapping</h3>
+                        <span class="eng-context">AI/ML Engineer · Unstructured Industrial Maintenance → SAP S/4HANA PM</span>
                     </div>
-                    <h3 data-i18n="proj_card_5_title" style="font-size: 1.25rem;">NLP Pipeline for Essay Evaluation</h3>
-                    <p style="color: var(--text-secondary); margin-bottom: var(--space-lg); min-height: 80px;" data-i18n="proj_card_5_desc">Development of an NLP system for evaluating English writing responses using semantic feature extraction and structured linguistic signals.</p>
+
+                    <div class="eng-kpi-grid">
+                        <div class="eng-kpi-item">
+                            <span class="eng-kpi-val">~5% → ~63%</span>
+                            <span class="eng-kpi-label">Lexical vs. Semantic Coverage</span>
+                        </div>
+                        <div class="eng-kpi-item">
+                            <span class="eng-kpi-val">~10⁴ → ~10²</span>
+                            <span class="eng-kpi-label">Expressions to Core Concepts</span>
+                        </div>
+                        <div class="eng-kpi-item">
+                            <span class="eng-kpi-val">κ &amp; Gwet's AC1</span>
+                            <span class="eng-kpi-label">Blind 2-LLM Family Agreement</span>
+                        </div>
+                        <div class="eng-kpi-item">
+                            <span class="eng-kpi-val">3 Sources</span>
+                            <span class="eng-kpi-label">Triangulated Surrogate GT</span>
+                        </div>
+                    </div>
+
                     <div class="badges">
-                        <span class="badge">NLP</span>
                         <span class="badge">Python</span>
-                        <span class="badge">Text Processing</span>
+                        <span class="badge">MiniLM Embeddings</span>
+                        <span class="badge">Semantic Clustering</span>
+                        <span class="badge">Cohen's κ / AC1</span>
+                        <span class="badge">LLM Judge Panel</span>
+                        <span class="badge">SAP S/4HANA PM</span>
                     </div>
-                </article>
 
-                <!-- Card 6 -->
-                <article class="matte-card project-card">
-                    <div style="margin-bottom: var(--space-md); display: flex; align-items: center; gap: 0.5rem;">
-                        <i class="ph ph-tree-structure" style="font-size: 1.5rem; color: var(--accent-primary);"></i>
-                        <span style="font-size: 0.8rem; text-transform: uppercase; letter-spacing: 1px; color: var(--accent-primary);">Feature Engineering</span>
+                    <div class="eng-link-bar">
+                        <a href="https://forge.coreweave.com/wandb/inglidesk-englishclass-institute/ielts-separated-optimized-v3/reports/Assessing-ML-Applicability-for-SAP-S-4HANA-PM-Catalog-Mapping--VmlldzoxODI1OTI2Mw?accessToken=mz4r3h9twkbohibvlx1qgsnjywlwspavs216wdcfzexnovoqkvqyq1gblgza48ga" target="_blank" class="eng-link-btn eng-link-btn--highlight" title="Published Technical Report on Weights & Biases">
+                            <i data-lucide="bar-chart-3" style="width: 15px; height: 15px;"></i>
+                            W&amp;B Signal Report
+                            <i data-lucide="arrow-up-right" style="width: 14px; height: 14px;"></i>
+                        </a>
+                        <a href="https://medium.com/@adien.aspen/assessing-ml-applicability-for-sap-s-4hana-pm-catalog-mapping-67514e3bcb6f" target="_blank" class="eng-link-btn" title="Published White Paper on Medium">
+                            <i data-lucide="book-open" style="width: 15px; height: 15px;"></i>
+                            Medium White Paper
+                            <i data-lucide="arrow-up-right" style="width: 14px; height: 14px;"></i>
+                        </a>
+                        <a href="https://github.com/AdienAspen" target="_blank" class="eng-link-btn" title="Case Study Repository">
+                            <i data-lucide="github" style="width: 15px; height: 15px;"></i>
+                            GitHub Case Study Repo
+                            <i data-lucide="arrow-up-right" style="width: 14px; height: 14px;"></i>
+                        </a>
                     </div>
-                    <h3 data-i18n="proj_card_6_title" style="font-size: 1.25rem;">Semantic Feature Extraction</h3>
-                    <p style="color: var(--text-secondary); margin-bottom: var(--space-lg); min-height: 80px;" data-i18n="proj_card_6_desc">Design of linguistic feature extractors capturing semantic coherence, lexical richness, and structural writing patterns.</p>
-                    <div class="badges">
-                        <span class="badge">Text Analytics</span>
-                        <span class="badge">ML Signals</span>
-                    </div>
-                </article>
+                </div>
 
-                <!-- Card 7 -->
-                <article class="matte-card project-card">
-                    <div style="margin-bottom: var(--space-md); display: flex; align-items: center; gap: 0.5rem;">
-                        <i class="ph ph-lightning" style="font-size: 1.5rem; color: var(--accent-primary);"></i>
-                        <span style="font-size: 0.8rem; text-transform: uppercase; letter-spacing: 1px; color: var(--accent-primary);">Deep Learning</span>
+                <div class="eng-spec-col">
+                    <!-- System Flow Diagram -->
+                    <div class="eng-flow" aria-label="Architecture Flow">
+                        <span class="eng-flow-step"><i data-lucide="database"></i> 3 Unstructured Sources</span>
+                        <span class="eng-flow-arrow">→</span>
+                        <span class="eng-flow-step"><i data-lucide="network"></i> MiniLM + Clustering (~10⁴)</span>
+                        <span class="eng-flow-arrow">→</span>
+                        <span class="eng-flow-step"><i data-lucide="compass"></i> Triangulated Surrogate GT</span>
+                        <span class="eng-flow-arrow">→</span>
+                        <span class="eng-flow-step"><i data-lucide="scale"></i> Blind 2-LLM Panel (κ, AC1)</span>
+                        <span class="eng-flow-arrow">→</span>
+                        <span class="eng-flow-step"><i data-lucide="file-check-2"></i> Go/No-Go Signal Report</span>
                     </div>
-                    <h3 data-i18n="proj_card_7_title" style="font-size: 1.25rem;">Transformer Model Fine-Tuning</h3>
-                    <p style="color: var(--text-secondary); margin-bottom: var(--space-lg); min-height: 80px;" data-i18n="proj_card_7_desc">Fine-tuning of transformer-based language models for automated writing evaluation tasks, adapting pretrained models to formal rubrics.</p>
+
+                    <div class="eng-spec-grid">
+                        <div class="eng-spec-block">
+                            <h4><i data-lucide="crosshair"></i> Engineering Problem &amp; Constraints</h4>
+                            <p>
+                                Evaluated whether free-text maintenance records from legacy third-party systems on productive assets could be mapped automatically to standardized SAP S/4HANA Plant Maintenance catalog codes—operating with <strong>zero labeled ground truth and no domain SME</strong>.
+                            </p>
+                        </div>
+                        <div class="eng-spec-block">
+                            <h4><i data-lucide="cpu"></i> Methodology &amp; Architecture Decisions</h4>
+                            <ul>
+                                <li><strong>Evidence Construction from Scratch:</strong> Separated three heterogeneous source structures and built surrogate ground truth triangulated from independent operational signals and published industry vocabularies.</li>
+                                <li><strong>Semantic Compression:</strong> Used sentence embeddings (MiniLM) and unsupervised clustering to condense ~10⁴ noisy technician expressions into a few hundred canonical maintenance concepts.</li>
+                                <li><strong>Blind Multi-LLM Evaluation Panel:</strong> Designed a two-family LLM evaluation protocol acting as independent blind annotators, quantifying inter-annotator reliability via Cohen's κ and Gwet's AC1 to handle class-imbalance paradoxes.</li>
+                            </ul>
+                        </div>
+                        <div class="eng-spec-block">
+                            <h4><i data-lucide="check-circle-2"></i> Engineering Outcome &amp; Decision Instrument</h4>
+                            <p>
+                                Semantic detection increased catalog coverage from <strong>~5% (baseline lexical matching) to ~63%</strong>. Delivered a formal <strong>Signal Report</strong> separating which targets genuinely require ML from those solvable via deterministic SAP configuration and upstream data preparation—providing an empirical go/no-go gate prior to modeling investment.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <!-- PROJECT 2: FSA SYNCHUB — ENTERPRISE SAP DATA INTEGRATION (JUL - AUG 2026) -->
+            <article class="eng-project-row" id="proj-fsa-synchub">
+                <div class="eng-meta-col">
+                    <div class="eng-meta-header">
+                        <span class="eng-period">
+                            <i data-lucide="building-2" style="width: 14px; height: 14px;"></i>
+                            Jul 2026 – Aug 2026 · SouthGeeks (Enterprise Contract)
+                        </span>
+                        <h3 style="font-size: 1.4rem;">FSA SyncHub — Legacy Maintenance Data &rarr; ERP Catalog Mapping</h3>
+                        <span class="eng-context">AI/ML Engineer · Provenance-Driven ML Architecture &amp; SAP S/4HANA PM Integration</span>
+                    </div>
+
+                    <div class="eng-kpi-grid">
+                        <div class="eng-kpi-item">
+                            <span class="eng-kpi-val">10-Year Horizon</span>
+                            <span class="eng-kpi-label">10–15k~ Records · 575+ Files</span>
+                        </div>
+                        <div class="eng-kpi-item">
+                            <span class="eng-kpi-val">3 Docker Stages</span>
+                            <span class="eng-kpi-label">Landing &rarr; QA &rarr; Production</span>
+                        </div>
+                        <div class="eng-kpi-item">
+                            <span class="eng-kpi-val">Dual-Axis Output</span>
+                            <span class="eng-kpi-label">Provenance + Backing Strength</span>
+                        </div>
+                        <div class="eng-kpi-item">
+                            <span class="eng-kpi-val">5 Catalogs + FL</span>
+                            <span class="eng-kpi-label">Asset-Hierarchy Constrained</span>
+                        </div>
+                    </div>
+
                     <div class="badges">
-                        <span class="badge">Transformers</span>
+                        <span class="badge">SAP S/4HANA PM</span>
+                        <span class="badge">GCP Agent Platform (Workbench)</span>
+                        <span class="badge">BigQuery</span>
+                        <span class="badge">Docker (3-Container Spec)</span>
+                        <span class="badge">GitLab Dedicated</span>
+                        <span class="badge">Python</span>
+                        <span class="badge">Provenance-Driven ML Design</span>
+                    </div>
+
+                    <div class="eng-link-bar">
+                        <a href="#architecture-spec-fsa-synchub" class="eng-link-btn eng-link-btn--highlight" title="Architecture & Interface Contract Blueprints">
+                            <i data-lucide="layers" style="width: 15px; height: 15px;"></i>
+                            Architecture Blueprint Summary
+                        </a>
+                        <a href="https://github.com/AdienAspen" target="_blank" class="eng-link-btn" title="GitHub Profile & Engineering Artifacts">
+                            <i data-lucide="github" style="width: 15px; height: 15px;"></i>
+                            GitHub Reference
+                            <i data-lucide="arrow-up-right" style="width: 14px; height: 14px;"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="eng-spec-col">
+                    <!-- System Flow Diagram -->
+                    <div class="eng-flow" aria-label="Architecture Flow">
+                        <span class="eng-flow-step"><i data-lucide="file-text"></i> Raw Technician Text</span>
+                        <span class="eng-flow-arrow">→</span>
+                        <span class="eng-flow-step"><i data-lucide="git-commit"></i> Clean Canonical Concept</span>
+                        <span class="eng-flow-arrow">→</span>
+                        <span class="eng-flow-step"><i data-lucide="sitemap"></i> Asset Hierarchy &amp; BigQuery Filter</span>
+                        <span class="eng-flow-arrow">→</span>
+                        <span class="eng-flow-step"><i data-lucide="shield-check"></i> Provenance + Backing Gate</span>
+                        <span class="eng-flow-arrow">→</span>
+                        <span class="eng-flow-step"><i data-lucide="database"></i> Approved SAP PM Code / Unknown</span>
+                    </div>
+
+                    <div class="eng-spec-grid">
+                        <div class="eng-spec-block">
+                            <h4><i data-lucide="crosshair"></i> Enterprise Program Context &amp; Design Mandate</h4>
+                            <p>
+                                Design and architecture phase of an enterprise asset-management data-integration program (via SouthGeeks for a large industrial renewable-energy operator), covering the hand-off of a decade of contractor-written maintenance records (10–15k~ records across 575+ XLSX, XML, JSON, and PDF files) into <strong>SAP S/4HANA Plant Maintenance</strong>. Owned the engineering design: the system architecture, interface contracts, and blueprint specifications that the build and modeling phases were required to honour.
+                            </p>
+                        </div>
+                        <div class="eng-spec-block">
+                            <h4><i data-lucide="cpu"></i> Architecture, Provenance &amp; Platform Alignment</h4>
+                            <ul>
+                                <li><strong>Fixed Resolution Chain &amp; Asset-Hierarchy Rule:</strong> Blueprinted how a technician's raw text becomes a valid ERP code via a strict non-skippable chain (<em>raw text &rarr; clean concept &rarr; approved code</em>). Established that filing a record within the physical SAP asset hierarchy is an upfront business decision that dictates which codes across the five SAP PM catalogs each asset is allowed to accept.</li>
+                                <li><strong>Evidence &amp; Provenance Architecture:</strong> Designed every system output to carry two separate axes simultaneously—<em>where it came from (provenance)</em> and <em>how strong the backing is</em>—preventing measured facts and model inferences from ever being reported as equivalent. Enforced three program rules: no figure without a control, zero pooling across heterogeneous sources, and an explicit <em>unknown</em> always beats an invented answer.</li>
+                                <li><strong>GCP 3-Stage Platform &amp; Perimeter Packaging:</strong> Designed the classifier as <strong>three isolated Docker containers</strong> aligned with the platform's <em>Landing &rarr; QA &rarr; Production</em> data stages, with <strong>BigQuery</strong> executing deterministic resolution over prepared data. Developed in <strong>Workbench (Google Cloud Agent Platform)</strong> within a sandboxed <strong>GitLab Dedicated</strong> instance behind a restricted network perimeter and scoped credentials.</li>
+                            </ul>
+                        </div>
+                        <div class="eng-spec-block">
+                            <h4><i data-lucide="check-circle-2"></i> Architectural Deliverables</h4>
+                            <p>
+                                Delivered the complete set of engineering blueprints, container boundary contracts, multi-source profiling audits, and cross-team ownership boundaries separating deterministic BigQuery data consolidation from ML-owned signal recovery.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <!-- PROJECT 3: AGENTIC OBSERVABILITY & ANOMALY DETECTION PLATFORM (FEB - JUL 2026) -->
+            <article class="eng-project-row" id="proj-agentic-observability">
+                <div class="eng-meta-col">
+                    <div class="eng-meta-header">
+                        <span class="eng-period">
+                            <i data-lucide="activity" style="width: 14px; height: 14px;"></i>
+                            Feb 2026 – Jul 2026 · Industrial-Grade R&amp;D POC
+                        </span>
+                        <h3 style="font-size: 1.4rem;">Agentic Observability &amp; Anomaly Detection Platform</h3>
+                        <span class="eng-context">Senior ML / Backend Engineer · Distributed Services Incident Intelligence</span>
+                    </div>
+
+                    <div class="eng-kpi-grid">
+                        <div class="eng-kpi-item">
+                            <span class="eng-kpi-val">90.0% Recall</span>
+                            <span class="eng-kpi-label">Injected-Incident Detection</span>
+                        </div>
+                        <div class="eng-kpi-item">
+                            <span class="eng-kpi-val">75.6% Precision</span>
+                            <span class="eng-kpi-label">240-Sample Shadow Run</span>
+                        </div>
+                        <div class="eng-kpi-item">
+                            <span class="eng-kpi-val">DLQ = 0 · 49 OK</span>
+                            <span class="eng-kpi-label">Zero Dead-Letter · Test Suite</span>
+                        </div>
+                        <div class="eng-kpi-item">
+                            <span class="eng-kpi-val">O(1) Lookup</span>
+                            <span class="eng-kpi-label">Redis <code>trace:{trace_id}</code></span>
+                        </div>
+                    </div>
+
+                    <div class="badges">
+                        <span class="badge">Python</span>
+                        <span class="badge">Isolation Forest</span>
+                        <span class="badge">HDBSCAN</span>
+                        <span class="badge">OpenTelemetry</span>
+                        <span class="badge">Redis Streams</span>
+                        <span class="badge">Docker Compose</span>
+                        <span class="badge">JSON Schema</span>
+                    </div>
+
+                    <div class="eng-link-bar">
+                        <a href="https://medium.com/@adien.aspen/observability-systems-in-the-age-of-ai-coding-9566a710aaa7" target="_blank" class="eng-link-btn eng-link-btn--highlight" title="Published Article on Medium">
+                            <i data-lucide="book-open" style="width: 15px; height: 15px;"></i>
+                            Read on Medium
+                            <i data-lucide="arrow-up-right" style="width: 14px; height: 14px;"></i>
+                        </a>
+                        <a href="#wandb-observability-report" class="eng-link-btn" title="W&B Report — ready for URL confirmation">
+                            <i data-lucide="bar-chart-3" style="width: 15px; height: 15px;"></i>
+                            Read W&amp;B Report
+                            <i data-lucide="arrow-up-right" style="width: 14px; height: 14px;"></i>
+                        </a>
+                        <a href="https://github.com/AdienAspen" target="_blank" class="eng-link-btn" title="GitHub Release v0.2.9-post-audit-runtime-hardening">
+                            <i data-lucide="github" style="width: 15px; height: 15px;"></i>
+                            GitHub Repo (v0.2.9)
+                            <i data-lucide="arrow-up-right" style="width: 14px; height: 14px;"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="eng-spec-col">
+                    <!-- System Flow Diagram -->
+                    <div class="eng-flow" aria-label="Architecture Flow">
+                        <span class="eng-flow-step"><i data-lucide="radio"></i> OTel Traces/Logs/Metrics</span>
+                        <span class="eng-flow-arrow">→</span>
+                        <span class="eng-flow-step"><i data-lucide="layers"></i> Redis Pub/Sub &amp; Streams</span>
+                        <span class="eng-flow-arrow">→</span>
+                        <span class="eng-flow-step"><i data-lucide="git-branch"></i> Isolation Forest + HDBSCAN</span>
+                        <span class="eng-flow-arrow">→</span>
+                        <span class="eng-flow-step"><i data-lucide="bot"></i> Skills-First Agent Gate</span>
+                        <span class="eng-flow-arrow">→</span>
+                        <span class="eng-flow-step"><i data-lucide="terminal-square"></i> Auditable RCA Output</span>
+                    </div>
+
+                    <div class="eng-spec-grid">
+                        <div class="eng-spec-block">
+                            <h4><i data-lucide="crosshair"></i> Problem &amp; Distributed Systems Scope</h4>
+                            <p>
+                                Designed and led an industrial-grade proof of concept combining OpenTelemetry instrumentation, event-driven streaming, dual unsupervised ML pipelines, and a governed agentic reasoning layer to detect and diagnose cascading incidents across simulated payments, checkout, orders, and Redis microservices.
+                            </p>
+                        </div>
+                        <div class="eng-spec-block">
+                            <h4><i data-lucide="cpu"></i> Dual ML Pipeline &amp; Skills-First Agentic Architecture</h4>
+                            <ul>
+                                <li><strong>Complementary Unsupervised Models:</strong> Built an <strong>Isolation Forest</strong> pipeline for service-level anomaly scoring and an <strong>HDBSCAN</strong> pipeline for temporal propagation clustering across latency, error rate, throughput, retry, and dependency signals.</li>
+                                <li><strong>Decoupled Telemetry Backbone:</strong> Instrumented microservices with OpenTelemetry and used Redis Pub/Sub + Streams with <code>trace:{trace_id}</code> O(1) lookups to decouple telemetry ingestion from correlation and context assembly.</li>
+                                <li><strong>Skills-First Agentic Reasoning Layer:</strong> Consumes compact telemetry context, evaluates multi-signal evidence, formulates root-cause hypotheses, enforces confidence and policy gates, and emits auditable recommended actions.</li>
+                            </ul>
+                        </div>
+                        <div class="eng-spec-block">
+                            <h4><i data-lucide="check-circle-2"></i> Verification &amp; Hardened Runtime</h4>
+                            <p>
+                                Achieved <strong>90% injected-incident recall and 75.6% precision</strong> across a 240-sample logical shadow run with zero dead-letter queue drops (<code>DLQ=0</code>) and 49 passing unit/integration tests under tagged release <code>v0.2.9-post-audit-runtime-hardening</code>.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </article>
+        </section>
+
+        <!-- ================================================================= -->
+        <!-- SECTION 2: CORE ML & DECISION SYSTEMS (2025 - EARLY 2026)         -->
+        <!-- ================================================================= -->
+        <section style="margin-top: var(--space-xl);">
+            <div class="eng-section-bar">
+                <h2 style="font-size: 1.75rem;">
+                    <i data-lucide="cpu" style="color: var(--accent-primary); width: 22px; height: 22px;"></i>
+                    Selected ML &amp; Decision Systems
+                </h2>
+                <span class="eng-section-tag">2025 – Early 2026 · Financial Risk Governance &amp; Multi-Task NLP</span>
+            </div>
+
+            <!-- PROJECT 4: CREDIT-APPROVAL DECISION PLATFORM (SEP 2025 - FEB 2026) -->
+            <article class="eng-project-row" id="proj-credit-risk">
+                <div class="eng-meta-col">
+                    <div class="eng-meta-header">
+                        <span class="eng-period">
+                            <i data-lucide="shield-alert" style="width: 14px; height: 14px;"></i>
+                            Sep 2025 – Feb 2026 · Independent System
+                        </span>
+                        <h3 style="font-size: 1.4rem;">Credit-Approval Decision Platform</h3>
+                        <span class="eng-context">AI &amp; ML Systems Developer · Auditable Risk, Fraud &amp; Payoff Governance</span>
+                    </div>
+
+                    <div class="eng-kpi-grid">
+                        <div class="eng-kpi-item">
+                            <span class="eng-kpi-val">3 XGBoost Models</span>
+                            <span class="eng-kpi-label">Default · Fraud · Payoff</span>
+                        </div>
+                        <div class="eng-kpi-item">
+                            <span class="eng-kpi-val">42.4% Recall</span>
+                            <span class="eng-kpi-label">At 0.11 Threshold (vs 0.04%)</span>
+                        </div>
+                        <div class="eng-kpi-item">
+                            <span class="eng-kpi-val">0.674 ROC-AUC</span>
+                            <span class="eng-kpi-label">T2 on ~8.1% Default Prevalence</span>
+                        </div>
+                        <div class="eng-kpi-item">
+                            <span class="eng-kpi-val">3-Way Decision</span>
+                            <span class="eng-kpi-label">APPROVE / REVIEW / REJECT</span>
+                        </div>
+                    </div>
+
+                    <div class="badges">
+                        <span class="badge">Python</span>
+                        <span class="badge">XGBoost</span>
+                        <span class="badge">scikit-learn</span>
+                        <span class="badge">Pandas</span>
+                        <span class="badge">Red Hat RHPAM / DMN</span>
+                        <span class="badge">Docker</span>
+                        <span class="badge">JSON Contracts</span>
+                    </div>
+
+                    <div class="eng-link-bar">
+                        <a href="https://wandb.ai/inglidesk-englishclass-institute/ielts-separated-optimized-v3/reports/Experimentation-Framework-for-Credit-Risk-Modeling--VmlldzoxNjE3OTM0Mw?accessToken=toc4vsjknu5qx4ggpesuqnwaei7r0s2byexg3qqu3rm2hfrp1gpxj1sbbedwkdjj" target="_blank" class="eng-link-btn eng-link-btn--highlight">
+                            <i data-lucide="bar-chart-3" style="width: 15px; height: 15px;"></i>
+                            W&amp;B Experimentation Report
+                            <i data-lucide="arrow-up-right" style="width: 14px; height: 14px;"></i>
+                        </a>
+                        <a href="https://medium.com/@adien.aspen/designing-an-agentic-credit-risk-platform-c9595f7bd6a6" target="_blank" class="eng-link-btn">
+                            <i data-lucide="book-open" style="width: 15px; height: 15px;"></i>
+                            Medium System Architecture
+                            <i data-lucide="arrow-up-right" style="width: 14px; height: 14px;"></i>
+                        </a>
+                        <a href="https://github.com/AdienAspen" target="_blank" class="eng-link-btn">
+                            <i data-lucide="github" style="width: 15px; height: 15px;"></i>
+                            GitHub Repo
+                            <i data-lucide="arrow-up-right" style="width: 14px; height: 14px;"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="eng-spec-col">
+                    <!-- System Flow Diagram -->
+                    <div class="eng-flow" aria-label="Architecture Flow">
+                        <span class="eng-flow-step"><i data-lucide="database"></i> Financial &amp; Dynamic Signals</span>
+                        <span class="eng-flow-arrow">→</span>
+                        <span class="eng-flow-step"><i data-lucide="boxes"></i> 3 XGBoost Backbones</span>
+                        <span class="eng-flow-arrow">→</span>
+                        <span class="eng-flow-step"><i data-lucide="sliders"></i> Threshold Optimization</span>
+                        <span class="eng-flow-arrow">→</span>
+                        <span class="eng-flow-step"><i data-lucide="scale"></i> BRMS Policy Layer (RHPAM)</span>
+                        <span class="eng-flow-arrow">→</span>
+                        <span class="eng-flow-step"><i data-lucide="check-square"></i> 3-Way Auditable Decision</span>
+                    </div>
+
+                    <div class="eng-spec-grid">
+                        <div class="eng-spec-block">
+                            <h4><i data-lucide="crosshair"></i> Problem &amp; Decision Architecture</h4>
+                            <p>
+                                Single-score credit models fail to separate default probability, fraud exposure, and early-payoff dynamics—and cannot enforce regulatory policy rules directly. Engineered an end-to-end decision platform uniting multiple specialized gradient boosting models with an enterprise BRMS governance layer.
+                            </p>
+                        </div>
+                        <div class="eng-spec-block">
+                            <h4><i data-lucide="cpu"></i> Multi-Model Engineering &amp; Governance</h4>
+                            <ul>
+                                <li><strong>Specialized Ensemble:</strong> Trained and benchmarked 3 distinct XGBoost models—T2 Credit Default (<code>ROC-AUC 0.674</code> on ~8.1% prevalence), T3 Fraud (operating threshold <code>0.35</code>), and T4 Payoff (operating threshold <code>0.40</code>).</li>
+                                <li><strong>Decision-Oriented Threshold Calibration:</strong> Shifted T2 operating threshold from default <code>0.50</code> to an optimized <code>0.11</code> cut-point, raising default capture recall from <strong>~0.04% to 42.4%</strong> under severe class imbalance.</li>
+                                <li><strong>BRMS Policy Integration:</strong> Built a deterministic policy-decider layer mapping multi-model outputs and business constraints into <code>APPROVE / REVIEW / REJECT</code> outcomes, containerized with Docker and structured around JSON data contracts for Red Hat RHPAM integration.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <!-- PROJECT 5: IELTS AUTOMATED ESSAY SCORING SYSTEM (JUN - SEP 2025) -->
+            <article class="eng-project-row" id="proj-ielts-aes">
+                <div class="eng-meta-col">
+                    <div class="eng-meta-header">
+                        <span class="eng-period">
+                            <i data-lucide="sparkles" style="width: 14px; height: 14px;"></i>
+                            Jun 2025 – Sep 2025 · Independent NLP System
+                        </span>
+                        <h3 style="font-size: 1.4rem;">IELTS Automated Essay Scoring System (AES)</h3>
+                        <span class="eng-context">AI &amp; Machine Learning Developer · Multi-Task DeBERTa-v3 Pipeline</span>
+                    </div>
+
+                    <div class="eng-kpi-grid">
+                        <div class="eng-kpi-item">
+                            <span class="eng-kpi-val">0.954 QWK</span>
+                            <span class="eng-kpi-label">Quadratic Weighted Kappa</span>
+                        </div>
+                        <div class="eng-kpi-item">
+                            <span class="eng-kpi-val">99.4% (±1.0)</span>
+                            <span class="eng-kpi-label">89.2% within ±0.5 IELTS Band</span>
+                        </div>
+                        <div class="eng-kpi-item">
+                            <span class="eng-kpi-val">0.692 Macro-F1</span>
+                            <span class="eng-kpi-label">Across 19 Band Classes/Head</span>
+                        </div>
+                        <div class="eng-kpi-item">
+                            <span class="eng-kpi-val">T = 1.017</span>
+                            <span class="eng-kpi-label">Per-Head Temp. Calibration</span>
+                        </div>
+                    </div>
+
+                    <div class="badges">
+                        <span class="badge">Python</span>
                         <span class="badge">PyTorch</span>
-                        <span class="badge">Fine-Tuning</span>
+                        <span class="badge">DeBERTa-v3</span>
+                        <span class="badge">Hugging Face</span>
+                        <span class="badge">Vertex AI</span>
+                        <span class="badge">AWS SageMaker</span>
                     </div>
-                </article>
+
+                    <div class="eng-link-bar">
+                        <a href="https://api.wandb.ai/links/inglidesk-englishclass-institute/70ut6aax" target="_blank" class="eng-link-btn eng-link-btn--highlight">
+                            <i data-lucide="bar-chart-3" style="width: 15px; height: 15px;"></i>
+                            W&amp;B Multi-Task Report
+                            <i data-lucide="arrow-up-right" style="width: 14px; height: 14px;"></i>
+                        </a>
+                        <a href="https://medium.com/@adien.aspen/bridging-human-and-machine-evaluation-via-two-phase-rubric-aligned-modeling-for-aes-e4fb82063c28" target="_blank" class="eng-link-btn">
+                            <i data-lucide="book-open" style="width: 15px; height: 15px;"></i>
+                            Medium Rubric-Aligned Article
+                            <i data-lucide="arrow-up-right" style="width: 14px; height: 14px;"></i>
+                        </a>
+                        <a href="https://github.com/AdienAspen" target="_blank" class="eng-link-btn">
+                            <i data-lucide="github" style="width: 15px; height: 15px;"></i>
+                            GitHub Repo
+                            <i data-lucide="arrow-up-right" style="width: 14px; height: 14px;"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="eng-spec-col">
+                    <!-- System Flow Diagram -->
+                    <div class="eng-flow" aria-label="Architecture Flow">
+                        <span class="eng-flow-step"><i data-lucide="file-text"></i> Essay Corpus (80/20 Split)</span>
+                        <span class="eng-flow-arrow">→</span>
+                        <span class="eng-flow-step"><i data-lucide="git-merge"></i> 4-Head DeBERTa-v3 Backbone</span>
+                        <span class="eng-flow-arrow">→</span>
+                        <span class="eng-flow-step"><i data-lucide="flame"></i> Hybrid Focal + CE Loss</span>
+                        <span class="eng-flow-arrow">→</span>
+                        <span class="eng-flow-step"><i data-lucide="gauge"></i> Temp. Calibration (T=1.017)</span>
+                        <span class="eng-flow-arrow">→</span>
+                        <span class="eng-flow-step"><i data-lucide="award"></i> 4 Analytic Band Scores</span>
+                    </div>
+
+                    <div class="eng-spec-grid">
+                        <div class="eng-spec-block">
+                            <h4><i data-lucide="crosshair"></i> Challenge &amp; Multi-Trait Formulation</h4>
+                            <p>
+                                Holistic essay scoring obscures specific linguistic weaknesses. Designed a rubric-aligned, two-phase NLP scoring pipeline capable of simultaneously predicting four official IELTS writing traits: <em>Task Response, Coherence &amp; Cohesion, Lexical Resource, and Grammatical Range &amp; Accuracy</em>.
+                            </p>
+                        </div>
+                        <div class="eng-spec-block">
+                            <h4><i data-lucide="cpu"></i> Architecture, Calibration &amp; Cloud Training</h4>
+                            <ul>
+                                <li><strong>4-Head Multi-Task DeBERTa-v3:</strong> Engineered a shared DeBERTa-v3 encoder with 4 specialized classification heads (19 half-band classes per head), trained with Hybrid Focal + Cross-Entropy loss, mixed precision (AMP), gradient accumulation, and early stopping.</li>
+                                <li><strong>Post-Hoc Calibration:</strong> Applied per-head temperature scaling (<code>T = 1.017</code>) on an 80/20 stratified validation split to align probability distributions with human scoring rubrics.</li>
+                                <li><strong>Production-Minded Cloud Execution:</strong> Refactored exploratory notebooks into modular training/evaluation scripts executed across Google Vertex AI and AWS SageMaker.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <!-- SUPPORTING DEVOPS & GOVERNANCE WORK (COMPACT ROW) -->
+            <article class="eng-project-row" id="proj-supporting-devops" style="padding: var(--space-lg) 0;">
+                <div class="eng-meta-col">
+                    <div class="eng-meta-header">
+                        <span class="eng-period">
+                            <i data-lucide="git-pull-request" style="width: 14px; height: 14px;"></i>
+                            2026 · Supporting DevOps &amp; Governance
+                        </span>
+                        <h3 style="font-size: 1.25rem;">Contract Version Control &amp; Automated LAN Backup</h3>
+                        <span class="eng-context">DevOps / Documentation Governance &amp; Operational Continuity</span>
+                    </div>
+                    <div class="badges">
+                        <span class="badge">GitLab CI/CD</span>
+                        <span class="badge">WSL / Ubuntu Runner</span>
+                        <span class="badge">Bash / SSH / rsync</span>
+                        <span class="badge">API Contract Governance</span>
+                        <span class="badge">JSON Manifests</span>
+                    </div>
+                </div>
+                <div class="eng-spec-col">
+                    <div class="eng-spec-grid">
+                        <div class="eng-spec-block">
+                            <h4><i data-lucide="git-Commit"></i> Git-Based Architecture &amp; Contract Governance (Aug 2026 · SouthGeeks)</h4>
+                            <p>
+                                Designed a Git/GitLab-based change-governance workflow for architecture blueprints, schemas, and API contracts across independent SAP S/4HANA modernization workstreams—structuring branch-to-main promotion, decision logs, and ClickUp traceability.
+                            </p>
+                        </div>
+                        <div class="eng-spec-block">
+                            <h4><i data-lucide="hard-drive-download"></i> Automated LAN Backup System for Active Projects (Feb 2026)</h4>
+                            <p>
+                                Implemented an auditable backup automation pipeline using GitLab CI/CD, a self-hosted GitLab Runner on WSL/Ubuntu, Bash, SSH, and <code>rsync</code> structured into <code>discover</code>, <code>dry-run</code>, and <code>backup</code> stages with JSON manifests and secret-exclusion rules.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </article>
+        </section>
+
+        <!-- ================================================================= -->
+        <!-- SECTION 3: FLAT TECHNICAL SKILL SET MATRIX                        -->
+        <!-- ================================================================= -->
+        <section class="section" style="padding-top: var(--space-xl);">
+            <div class="eng-section-bar" style="margin-bottom: var(--space-lg);">
+                <h2 style="font-size: 1.75rem;">
+                    <i data-lucide="layers" style="color: var(--accent-primary); width: 22px; height: 22px;"></i>
+                    Technical Skill Set &amp; Production Harness
+                </h2>
+                <span class="eng-section-tag">Core Stack Across ML, Observability &amp; Cloud Infrastructure</span>
+            </div>
+
+            <div class="eng-flat-matrix">
+                <!-- Cell 1 -->
+                <div class="eng-matrix-cell">
+                    <h3 style="font-size: 1.1rem;">
+                        <i data-lucide="brain-circuit"></i> ML, NLP &amp; Decision Systems
+                    </h3>
+                    <div class="badges">
+                        <span class="badge">Python</span>
+                        <span class="badge">scikit-learn</span>
+                        <span class="badge">PyTorch</span>
+                        <span class="badge">XGBoost</span>
+                        <span class="badge">Hugging Face (DeBERTa / MiniLM)</span>
+                        <span class="badge">spaCy NER</span>
+                        <span class="badge">Isolation Forest</span>
+                        <span class="badge">HDBSCAN</span>
+                        <span class="badge">Red Hat RHPAM / DMN</span>
+                        <span class="badge">Cohen's κ / Gwet's AC1</span>
+                    </div>
+                </div>
+
+                <!-- Cell 2 -->
+                <div class="eng-matrix-cell">
+                    <h3 style="font-size: 1.1rem;">
+                        <i data-lucide="server"></i> Backend, Observability &amp; Data
+                    </h3>
+                    <div class="badges">
+                        <span class="badge">FastAPI / Flask</span>
+                        <span class="badge">OpenTelemetry</span>
+                        <span class="badge">Redis (Pub/Sub &amp; Streams)</span>
+                        <span class="badge">Pandas / NumPy</span>
+                        <span class="badge">JSON Schema Contracts</span>
+                        <span class="badge">SQL</span>
+                        <span class="badge">LangChain / LangGraph</span>
+                        <span class="badge">Skills-First Agentic Gates</span>
+                        <span class="badge">SAP S/4HANA PM Context</span>
+                    </div>
+                </div>
+
+                <!-- Cell 3 -->
+                <div class="eng-matrix-cell">
+                    <h3 style="font-size: 1.1rem;">
+                        <i data-lucide="cloud-cog"></i> Cloud, MLOps &amp; Delivery
+                    </h3>
+                    <div class="badges">
+                        <span class="badge">GCP (Cloud Run, Vertex AI, BigQuery, Cloud SQL)</span>
+                        <span class="badge">AWS (SageMaker, S3, EC2)</span>
+                        <span class="badge">Docker &amp; Docker Compose</span>
+                        <span class="badge">Git / GitHub / GitLab CI/CD</span>
+                        <span class="badge">Linux / Bash / WSL</span>
+                        <span class="badge">Terraform / IaC Basics</span>
+                        <span class="badge">Weights &amp; Biases</span>
+                    </div>
+                </div>
             </div>
         </section>
 
-        <!-- Technical Skills Section -->
-        <section class="section" style="border-top: 1px solid var(--accent-border);">
-            <h2 style="font-size: 2.2rem; margin-bottom: var(--space-xl); text-align: center; color: var(--accent-primary);" data-i18n="sec_tech_skills">Technical Skill Set</h2>
-            
-            <div class="split-3-col">
-                <!-- ML/AI Frameworks -->
-                <div class="matte-card">
-                    <h3 style="font-size: 1.1rem; margin-bottom: var(--space-md); color: var(--accent-primary); border-bottom: 1px solid var(--accent-border); padding-bottom: 0.5rem;" data-i18n="skill_cat_ml">ML/AI Frameworks</h3>
-                    <div class="badges">
-                        <span class="badge">TensorFlow</span>
-                        <span class="badge">PyTorch</span>
-                        <span class="badge">Keras</span>
-                        <span class="badge">scikit-learn</span>
-                        <span class="badge">Hugging Face</span>
-                        <span class="badge">spaCy</span>
-                        <span class="badge">NLTK</span>
-                        <span class="badge">Transformers</span>
-                    </div>
-                </div>
-
-                <!-- Languages & Tools -->
-                <div class="matte-card">
-                    <h3 style="font-size: 1.1rem; margin-bottom: var(--space-md); color: var(--accent-primary); border-bottom: 1px solid var(--accent-border); padding-bottom: 0.5rem;" data-i18n="skill_cat_lang">Languages & Tools</h3>
-                    <div class="badges">
-                        <span class="badge">Python</span>
-                        <span class="badge">YAML / JSON</span>
-                        <span class="badge">Bash / Shell</span>
-                        <span class="badge">XML</span>
-                        <span class="badge">Drools (DRL)</span>
-                        <span class="badge">SQL</span>
-                        <span class="badge">HTML / JS</span>
-                    </div>
-                </div>
-
-                <!-- Cloud & MLOps -->
-                <div class="matte-card">
-                    <h3 style="font-size: 1.1rem; margin-bottom: var(--space-md); color: var(--accent-primary); border-bottom: 1px solid var(--accent-border); padding-bottom: 0.5rem;" data-i18n="skill_cat_cloud">Cloud & MLOps</h3>
-                    <div class="badges">
-                        <span class="badge">AWS SageMaker</span>
-                        <span class="badge">Google Vertex AI</span>
-                        <span class="badge">GitHub</span>
-                        <span class="badge">Docker / K8s</span>
-                        <span class="badge">Apache Kafka</span>
-                        <span class="badge">RedHat OpenShift</span>
-                    </div>
-                </div>
-            </div>
+        <!-- Page Foot Quote: Nelson Mandela -->
+        <section class="eng-quote-section" aria-label="Epigraph">
+            <blockquote class="eng-quote-box">
+                <p class="eng-quote-text">&ldquo;I like friends who have independent minds because they tend to make you see problems from all angles.&rdquo;</p>
+                <cite class="eng-quote-author" style="font-style: normal;">&mdash; Nelson Mandela</cite>
+            </blockquote>
         </section>
     </main>
 
@@ -211,7 +676,7 @@
         </div>
         <div class="footer-bottom">
             <div class="container" style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-                <p>&copy; 2026 Adien | AI/ML Developer</p>
+                <p>&copy; 2026 Rodrigo Donoso Yáñez | AI/ML Engineer</p>
                 <p data-i18n="footer_tagline">Building intelligent solutions for tomorrow</p>
             </div>
         </div>
@@ -219,5 +684,10 @@
 
     <script src="js/lang.js"></script>
     <script src="js/app.js"></script>
+    <script>
+        if (window.lucide) {
+            lucide.createIcons();
+        }
+    </script>
 </body>
 </html>

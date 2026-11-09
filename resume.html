@@ -26,7 +26,7 @@
 <body>
     <nav>
         <div class="container nav-container">
-            <a href="index.html" class="logo">AI-Machine Learning Developer</a>
+            <a href="index.html" class="logo">RODRIGO DONOSO <span class="accent">/</span> <span style="color: var(--text-secondary); font-weight: 500; font-size: 0.95rem;">AI·ML ENGINEER</span></a>
             <ul class="nav-links">
                 <li><a href="index.html" data-i18n="nav_home">Home</a></li>
                 <li><a href="projects.html" data-i18n="nav_projects">Projects</a></li>
@@ -49,9 +49,9 @@
             <div style="display: flex; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; gap: var(--space-md); margin-bottom: var(--space-lg);">
                 <div>
                     <h1 style="font-size: clamp(2.5rem, 5vw, 3.5rem); margin-bottom: var(--space-xs); line-height: 1.1;">Rodrigo Donoso Yáñez</h1>
-                    <h2 style="font-size: 1.5rem; color: var(--text-secondary); font-weight: 500;" data-i18n="resume_title">AI & ML Developer</h2>
+                    <h2 style="font-size: 1.5rem; color: var(--text-secondary); font-weight: 500;" data-i18n="resume_title">Machine Learning / AI Engineer — Production ML Systems, Enterprise Data Integration &amp; Agentic AI</h2>
                 </div>
-                <a href="Curriculum/Curric-AI-ML Develop-RDonoso-2026 (Engl).pdf" target="_blank" class="btn btn-primary" data-i18n-href="cv_file">
+                <a href="Curriculum/Resume_Rodrigo_Donoso_AI_ML_2026_v2(Aug).pdf" target="_blank" class="btn btn-primary" data-i18n-href="cv_file">
                     <i class="ph ph-download-simple" style="margin-right: 0.5rem; font-size: 1.2rem;"></i> <span data-i18n="btn_download_cv">Download Resume</span>
                 </a>
             </div>
@@ -81,7 +81,7 @@
                     <div style="flex: 1; min-width: 320px;">
                         <h3 class="resume-section-title"><i class="ph ph-user"></i> <span data-i18n="summary_title">Professional Summary</span></h3>
                         <p style="color: var(--text-secondary); font-size: 1rem; line-height: 1.7;" data-i18n="summary_text">
-                           Junior / Semi-Senior ML & AI Developer focused on building end-to-end, production-minded systems rather than isolated models. Over the last year I have delivered two industry-relevant portfolio projects: an IELTS essay scoring system and a credit-approval decision platform, using Python, Docker and cloud platforms (Vertex AI, AWS SageMaker). I rely heavily on AI coding assistants (GPT, Claude, Gemini) to speed up implementation while I focus on system design, data contracts, evaluation and reliability. I am looking for a role where I can grow as an engineer and contribute to scalable AI solutions in close collaboration with data, platform and product teams.
+                           Machine Learning / AI Engineer working at the intersection of ML systems and IT infrastructure, with distributed services, backend, and observability, focused on data quality and AI-native engineering workflows. Recent work includes an enterprise SAP S/4HANA Plant Maintenance data-integration initiative for a Fortune 500 renewable-energy operator via SouthGeeks, an applied NLP feasibility study on unstructured maintenance records, an agentic anomaly-detection platform for distributed services, and a credit-approval decision platform with auditable ML and business rules. My tech-stack harness includes Python, scikit-learn, PyTorch, NLP, feature engineering, model evaluation, GCP/AWS workflows, Docker, Git/GitLab, OpenTelemetry, APIs, and contract-driven development. I bridge data science and software engineering to turn raw operational data into reliable, traceable AI solutions.
                         </p>
                     </div>
                     <div style="flex: 0 0 280px; margin-top: var(--space-md);">
@@ -103,20 +103,52 @@
                     
                     <div class="timeline">
                         <div class="timeline-item">
-                            <span class="timeline-date" data-i18n="date_sep_pres">Sep 2025 – Present | Remote-Independent</span>
-                            <h4 class="timeline-role" data-i18n="role_1">AI & ML Systems Developer – Independent Project</h4>
+                            <span class="timeline-date">Sep 2026 – Oct 2026 | Remote-Independent</span>
+                            <h4 class="timeline-role">AI/ML Engineer – Applied NLP Feasibility Study</h4>
+                            <div class="timeline-company">Unstructured Maintenance Records &rarr; SAP S/4HANA PM Catalog Mapping</div>
+                            <div class="timeline-desc">
+                                Conducted an applied NLP feasibility study assessing automated mapping of free-text asset maintenance records to SAP S/4HANA PM catalog codes without labeled data or a domain SME. Built triangulated surrogate ground truth across three heterogeneous data sources, compressed ~10⁴ technician expressions into core concepts via MiniLM embeddings and clustering (raising catalog coverage from ~5% to ~63%), and evaluated agreement with a blind two-family LLM panel (κ, AC1) to deliver a go/no-go Signal Report.<br>
+                                <a href="projects.html#proj-nlp-feasibility" style="color: var(--accent-primary); font-weight: 600; font-size: 0.82rem; display: inline-block; margin-top: 0.35rem;">&rarr; View engineering case study &amp; metrics in Projects</a>
+                            </div>
+                        </div>
+
+                        <div class="timeline-item">
+                            <span class="timeline-date">Jul 2026 – Aug 2026 | Remote · SouthGeeks</span>
+                            <h4 class="timeline-role">AI/ML Engineer – FSA SyncHub, Legacy Maintenance Data &rarr; ERP Catalog Mapping</h4>
+                            <div class="timeline-company">Enterprise Asset-Management Program (Fortune 500 Operator)</div>
+                            <div class="timeline-desc">
+                                Owned the ML engineering design, interface contracts, and architecture blueprints for migrating a decade of contractor maintenance records (10–15k~ records, 575+ files) into SAP S/4HANA Plant Maintenance. Defined the fixed resolution chain (raw text &rarr; clean concept &rarr; approved ERP code), upfront asset-hierarchy constraints, and a dual-axis provenance/backing architecture where explicit <em>unknowns</em> prevent hallucinated codes. Packaged the classifier design as three Docker containers across Landing/QA/Production stages with BigQuery on Google Cloud Agent Platform (Workbench) and GitLab Dedicated.<br>
+                                <a href="projects.html#proj-fsa-synchub" style="color: var(--accent-primary); font-weight: 600; font-size: 0.82rem; display: inline-block; margin-top: 0.35rem;">&rarr; View architecture blueprint &amp; specs in Projects</a>
+                            </div>
+                        </div>
+
+                        <div class="timeline-item">
+                            <span class="timeline-date">Feb 2026 – Jul 2026 | Remote-Independent</span>
+                            <h4 class="timeline-role">Senior ML / Backend Engineer – Industrial-Grade R&amp;D POC</h4>
+                            <div class="timeline-company">Agentic Observability &amp; Anomaly Detection Platform</div>
+                            <div class="timeline-desc">
+                                Designed and led a distributed incident-intelligence platform combining OpenTelemetry instrumentation, Redis Pub/Sub + Streams decoupling, Isolation Forest + HDBSCAN anomaly pipelines, and a Skills-First agentic reasoning layer with confidence/policy gates—verified under Docker Compose with unit/integration tests and JSON Schema contracts.<br>
+                                <a href="projects.html#proj-agentic-observability" style="color: var(--accent-primary); font-weight: 600; font-size: 0.82rem; display: inline-block; margin-top: 0.35rem;">&rarr; View observability pipeline &amp; metrics in Projects</a>
+                            </div>
+                        </div>
+
+                        <div class="timeline-item">
+                            <span class="timeline-date" data-i18n="date_sep_pres">Sep 2025 – Feb 2026 | Remote-Independent</span>
+                            <h4 class="timeline-role" data-i18n="role_1">AI &amp; ML Systems Developer – Independent Project</h4>
                             <div class="timeline-company" data-i18n="comp_1">Credit-Approval Decision Platform</div>
                             <div class="timeline-desc" data-i18n="desc_1">
-                                Planned, designed and developed an end-to-end credit-approval decision system combining multiple ML models into a single auditable decision. Factored notebooks into production-minded training scripts with versioned datasets. Built a policy-decider layer for BRMS integration (Red Hat RHPAM). Containerized the workflow with Docker for GCP/AWS deployment. Defined data contracts for Agentic workflows (LangChain).
+                                Planned, designed and developed an end-to-end credit-approval decision system combining credit risk, fraud, and payoff XGBoost models into a single auditable decision flow. Factored notebooks into production-minded training scripts with versioned datasets. Built a policy-decider layer for BRMS integration (Red Hat RHPAM) and containerized the workflow with Docker.<br>
+                                <a href="projects.html#proj-credit-risk" style="color: var(--accent-primary); font-weight: 600; font-size: 0.82rem; display: inline-block; margin-top: 0.35rem;">&rarr; View decision engine &amp; W&amp;B report in Projects</a>
                             </div>
                         </div>
 
                         <div class="timeline-item">
                             <span class="timeline-date" data-i18n="date_jun_sep">Jun 2025 – Sep 2025 | Remote</span>
-                            <h4 class="timeline-role" data-i18n="role_2">AI & Machine Learning Developer – Independent Project</h4>
+                            <h4 class="timeline-role" data-i18n="role_2">AI &amp; Machine Learning Developer – Independent Project</h4>
                             <div class="timeline-company" data-i18n="comp_2">IELTS Essay Scoring System</div>
                             <div class="timeline-desc" data-i18n="desc_2">
-                                Designed an automated scoring system using DeBERTa-based architecture predicting multiple traits. Owned full ML pipeline: data cleaning, splits, multi-head modeling, calibration. Migrated to scripted training for APIs. Ran experiments on Vertex AI & AWS SageMaker.
+                                Designed an automated scoring system using a 4-head DeBERTa-v3 multi-task architecture predicting multiple IELTS writing traits. Owned the full ML workflow: data cleaning, splits, multi-head modeling, QWK/MAE evaluation, temperature calibration, and cloud execution on Vertex AI &amp; AWS SageMaker.<br>
+                                <a href="projects.html#proj-ielts-aes" style="color: var(--accent-primary); font-weight: 600; font-size: 0.82rem; display: inline-block; margin-top: 0.35rem;">&rarr; View NLP pipeline &amp; metrics in Projects</a>
                             </div>
                         </div>
                         
@@ -143,8 +175,13 @@
                 <!-- Right Column: Edu & Skills -->
                 <div>
                     <!-- Education -->
-                    <h3 class="resume-section-title"><i class="ph ph-graduation-cap"></i> <span data-i18n="res_edu">Education & Certifications</span></h3>
+                    <h3 class="resume-section-title"><i class="ph ph-graduation-cap"></i> <span data-i18n="res_edu">Education &amp; Certifications</span></h3>
                     <div class="timeline" style="margin-bottom: var(--space-xl);">
+                        <div class="timeline-item">
+                            <span class="timeline-date">2025 – 2026 | Micro-Credentials</span>
+                            <h4 class="timeline-role">Cloud Native, Streaming &amp; Observability Series</h4>
+                            <div class="timeline-company">Linux Foundation (NCFC, SRE, CI/CD, OpenTelemetry) · Confluent/IBM (Apache Kafka &amp; Flink) · Microsoft Learn (Applied AI on Azure)</div>
+                        </div>
                         <div class="timeline-item">
                             <span class="timeline-date" data-i18n="date_mar_jun_25">Mar 2025 – Jun 2025 | Remote</span>
                             <h4 class="timeline-role" data-i18n="edu_1">Generative AI Engineering Specialization</h4>
@@ -172,6 +209,15 @@
                         <div class="skill-item"><strong data-i18n="comp_prac">Practices:</strong> <span data-i18n="comp_prac_desc">Git/GitHub, clean code, tracking, documentation, iterative cycles.</span></div>
                     </div>
 
+                    <!-- Portrait Image 4- (Inserted between Core Competencies and Languages) -->
+                    <div style="margin-bottom: var(--space-xl); border: 1px solid var(--accent-border); border-radius: var(--border-radius); background: var(--bg-surface); padding: 0.5rem;">
+                        <img src="Images/4-.png" alt="Rodrigo Donoso Yáñez — AI/ML Systems Engineer" style="width: 100%; border-radius: 2px; display: block;">
+                        <div style="display: flex; justify-content: space-between; align-items: center; padding-top: 0.5rem; font-size: 0.75rem; color: var(--text-secondary); text-transform: uppercase; letter-spacing: 0.05em;">
+                            <span>Production ML · Enterprise Data · Observability</span>
+                            <span style="color: var(--accent-primary);">2026</span>
+                        </div>
+                    </div>
+
                     <!-- Languages -->
                     <h3 class="resume-section-title"><i class="ph ph-translate"></i> <span data-i18n="res_lang">Languages</span></h3>
                     <div style="display: flex; gap: var(--space-lg); margin-bottom: var(--space-xl);">
@@ -185,6 +231,14 @@
                 </div>
 
             </div>
+        </section>
+
+        <!-- Page Foot Quote: J. Krishnamurti -->
+        <section class="eng-quote-section" aria-label="Epigraph">
+            <blockquote class="eng-quote-box">
+                <p class="eng-quote-text">&ldquo;Learning and freedom are always together.&rdquo;</p>
+                <cite class="eng-quote-author" style="font-style: normal;">&mdash; J. Krishnamurti</cite>
+            </blockquote>
         </section>
     </main>
 
