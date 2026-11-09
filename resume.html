@@ -6,7 +6,7 @@
     <title>Resume | Rodrigo Donoso Yáñez</title>
     <!-- Phosphor Icons -->
     <script src="https://unpkg.com/@phosphor-icons/web"></script>
-    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="styles/main.css?v=2.1">
     <style>
         .timeline-item { position: relative; padding-left: 1.5rem; margin-bottom: var(--space-lg); border-left: 2px solid var(--accent-border); }
         .timeline-item::before { content: ''; position: absolute; left: -6px; top: 0; width: 10px; height: 10px; border-radius: 50%; background: var(--accent-primary); }
@@ -26,7 +26,7 @@
 <body>
     <nav>
         <div class="container nav-container">
-            <a href="index.html" class="logo">RODRIGO DONOSO <span class="accent">/</span> <span style="color: var(--text-secondary); font-weight: 500; font-size: 0.95rem;">AI·ML ENGINEER</span></a>
+            <a href="index.html" class="logo">RODRIGO DONOSO <span class="accent">/</span> <span style="color: var(--text-secondary); font-weight: 500; font-size: 0.95rem;" data-i18n="nav_role_badge">AI·ML ENGINEER</span></a>
             <ul class="nav-links">
                 <li><a href="index.html" data-i18n="nav_home">Home</a></li>
                 <li><a href="projects.html" data-i18n="nav_projects">Projects</a></li>
@@ -103,30 +103,30 @@
                     
                     <div class="timeline">
                         <div class="timeline-item">
-                            <span class="timeline-date">Sep 2026 – Oct 2026 | Remote-Independent</span>
-                            <h4 class="timeline-role">AI/ML Engineer – Applied NLP Feasibility Study</h4>
-                            <div class="timeline-company">Unstructured Maintenance Records &rarr; SAP S/4HANA PM Catalog Mapping</div>
-                            <div class="timeline-desc">
+                            <span class="timeline-date" data-i18n="date_sep_oct_26">Sep 2026 – Oct 2026 | Remote-Independent</span>
+                            <h4 class="timeline-role" data-i18n="role_0a">AI/ML Engineer – Applied NLP Feasibility Study</h4>
+                            <div class="timeline-company" data-i18n="comp_0a">Unstructured Maintenance Records &rarr; SAP S/4HANA PM Catalog Mapping</div>
+                            <div class="timeline-desc" data-i18n="desc_0a">
                                 Conducted an applied NLP feasibility study assessing automated mapping of free-text asset maintenance records to SAP S/4HANA PM catalog codes without labeled data or a domain SME. Built triangulated surrogate ground truth across three heterogeneous data sources, compressed ~10⁴ technician expressions into core concepts via MiniLM embeddings and clustering (raising catalog coverage from ~5% to ~63%), and evaluated agreement with a blind two-family LLM panel (κ, AC1) to deliver a go/no-go Signal Report.<br>
                                 <a href="projects.html#proj-nlp-feasibility" style="color: var(--accent-primary); font-weight: 600; font-size: 0.82rem; display: inline-block; margin-top: 0.35rem;">&rarr; View engineering case study &amp; metrics in Projects</a>
                             </div>
                         </div>
 
                         <div class="timeline-item">
-                            <span class="timeline-date">Jul 2026 – Aug 2026 | Remote · SouthGeeks</span>
-                            <h4 class="timeline-role">AI/ML Engineer – FSA SyncHub, Legacy Maintenance Data &rarr; ERP Catalog Mapping</h4>
-                            <div class="timeline-company">Enterprise Asset-Management Program (Fortune 500 Operator)</div>
-                            <div class="timeline-desc">
+                            <span class="timeline-date" data-i18n="date_jul_aug_26">Jul 2026 – Aug 2026 | Remote · SouthGeeks</span>
+                            <h4 class="timeline-role" data-i18n="role_0b">AI/ML Engineer – FSA SyncHub, Legacy Maintenance Data &rarr; ERP Catalog Mapping</h4>
+                            <div class="timeline-company" data-i18n="comp_0b">Enterprise Asset-Management Program (Fortune 500 Operator)</div>
+                            <div class="timeline-desc" data-i18n="desc_0b">
                                 Owned the ML engineering design, interface contracts, and architecture blueprints for migrating a decade of contractor maintenance records (10–15k~ records, 575+ files) into SAP S/4HANA Plant Maintenance. Defined the fixed resolution chain (raw text &rarr; clean concept &rarr; approved ERP code), upfront asset-hierarchy constraints, and a dual-axis provenance/backing architecture where explicit <em>unknowns</em> prevent hallucinated codes. Packaged the classifier design as three Docker containers across Landing/QA/Production stages with BigQuery on Google Cloud Agent Platform (Workbench) and GitLab Dedicated.<br>
                                 <a href="projects.html#proj-fsa-synchub" style="color: var(--accent-primary); font-weight: 600; font-size: 0.82rem; display: inline-block; margin-top: 0.35rem;">&rarr; View architecture blueprint &amp; specs in Projects</a>
                             </div>
                         </div>
 
                         <div class="timeline-item">
-                            <span class="timeline-date">Feb 2026 – Jul 2026 | Remote-Independent</span>
-                            <h4 class="timeline-role">Senior ML / Backend Engineer – Industrial-Grade R&amp;D POC</h4>
-                            <div class="timeline-company">Agentic Observability &amp; Anomaly Detection Platform</div>
-                            <div class="timeline-desc">
+                            <span class="timeline-date" data-i18n="date_feb_jul_26">Feb 2026 – Jul 2026 | Remote-Independent</span>
+                            <h4 class="timeline-role" data-i18n="role_0c">Senior ML / Backend Engineer – Industrial-Grade R&amp;D POC</h4>
+                            <div class="timeline-company" data-i18n="comp_0c">Agentic Observability &amp; Anomaly Detection Platform</div>
+                            <div class="timeline-desc" data-i18n="desc_0c">
                                 Designed and led a distributed incident-intelligence platform combining OpenTelemetry instrumentation, Redis Pub/Sub + Streams decoupling, Isolation Forest + HDBSCAN anomaly pipelines, and a Skills-First agentic reasoning layer with confidence/policy gates—verified under Docker Compose with unit/integration tests and JSON Schema contracts.<br>
                                 <a href="projects.html#proj-agentic-observability" style="color: var(--accent-primary); font-weight: 600; font-size: 0.82rem; display: inline-block; margin-top: 0.35rem;">&rarr; View observability pipeline &amp; metrics in Projects</a>
                             </div>
@@ -154,16 +154,16 @@
                         
                         <div class="timeline-item">
                             <span class="timeline-date" data-i18n="date_mar_jun">Mar 2025 – Jun 2025 | Remote</span>
-                            <h4 class="timeline-role" data-i18n="role_3">Junior ML & AI Engineer – Capstone Projects</h4>
+                            <h4 class="timeline-role" data-i18n="role_3">Junior ML &amp; AI Engineer – Capstone Projects</h4>
                             <div class="timeline-company" data-i18n="comp_3">IBM-Academy Generative AI Engineering</div>
                             <div class="timeline-desc" data-i18n="desc_3">
-                                Deep Learning for tabular/time-series (PyTorch/Keras). GenAI web app (Flask + Python) with LLM API. RAG patterns & data evaluation workflows. Applied software engineering best practices: Git/GitHub, modular code, docs.
+                                Deep Learning for tabular/time-series (PyTorch/Keras). GenAI web app (Flask + Python) with LLM API. RAG patterns &amp; data evaluation workflows. Applied software engineering best practices: Git/GitHub, modular code, docs.
                             </div>
                         </div>
 
                         <div class="timeline-item">
                             <span class="timeline-date" data-i18n="date_dec_pres">Dec 2024 – Present | Remote</span>
-                            <h4 class="timeline-role" data-i18n="role_4">AI Trainer & Prompt Designer – Freelance</h4>
+                            <h4 class="timeline-role" data-i18n="role_4">AI Trainer &amp; Prompt Designer – Freelance</h4>
                             <div class="timeline-company" data-i18n="comp_4">Outlier / Alignerr</div>
                             <div class="timeline-desc" data-i18n="desc_4">
                                 Evaluated LLM outputs and provided structured feedback to improve model behavior (RLHF). Developed strong sense of LLM limitations, edge cases, and safety components.
@@ -178,9 +178,9 @@
                     <h3 class="resume-section-title"><i class="ph ph-graduation-cap"></i> <span data-i18n="res_edu">Education &amp; Certifications</span></h3>
                     <div class="timeline" style="margin-bottom: var(--space-xl);">
                         <div class="timeline-item">
-                            <span class="timeline-date">2025 – 2026 | Micro-Credentials</span>
-                            <h4 class="timeline-role">Cloud Native, Streaming &amp; Observability Series</h4>
-                            <div class="timeline-company">Linux Foundation (NCFC, SRE, CI/CD, OpenTelemetry) · Confluent/IBM (Apache Kafka &amp; Flink) · Microsoft Learn (Applied AI on Azure)</div>
+                            <span class="timeline-date" data-i18n="date_micro_25_26">2025 – 2026 | Micro-Credentials</span>
+                            <h4 class="timeline-role" data-i18n="edu_0">Cloud Native, Streaming &amp; Observability Series</h4>
+                            <div class="timeline-company" data-i18n="edu_0_comp">Linux Foundation (NCFC, SRE, CI/CD, OpenTelemetry) · Confluent/IBM (Apache Kafka &amp; Flink) · Microsoft Learn (Applied AI on Azure)</div>
                         </div>
                         <div class="timeline-item">
                             <span class="timeline-date" data-i18n="date_mar_jun_25">Mar 2025 – Jun 2025 | Remote</span>
@@ -202,18 +202,18 @@
                     <!-- Competencies -->
                     <h3 class="resume-section-title"><i class="ph ph-cpu"></i> <span data-i18n="res_comp">Core Competencies</span></h3>
                     <div class="skills-list" style="margin-bottom: var(--space-xl);">
-                        <div class="skill-item"><strong data-i18n="comp_prog">Programming & ML:</strong> <span data-i18n="comp_prog_desc">Python (Pandas, NumPy, scikit-learn, PyTorch), Jupyter, basic Flask APIs.</span></div>
-                        <div class="skill-item"><strong data-i18n="comp_cloud">Cloud & MLOps:</strong> <span data-i18n="comp_cloud_desc">GCP (Vertex AI), AWS (SageMaker, S3, EC2), Docker, Linux; early IaC.</span></div>
-                        <div class="skill-item"><strong data-i18n="comp_back">Backend & Data:</strong> <span data-i18n="comp_back_desc">REST-style services, JSON data contracts, SQL basics, data pipelines mindset.</span></div>
-                        <div class="skill-item"><strong data-i18n="comp_ai">AI/GenAI:</strong> <span data-i18n="comp_ai_desc">LLMs, embeddings, prompt engineering, RAG, agentic frameworks (LangChain).</span></div>
-                        <div class="skill-item"><strong data-i18n="comp_prac">Practices:</strong> <span data-i18n="comp_prac_desc">Git/GitHub, clean code, tracking, documentation, iterative cycles.</span></div>
+                        <div class="skill-item"><strong data-i18n="comp_prog">Programming &amp; ML:</strong> <span data-i18n="comp_prog_desc">Python (Pandas, NumPy, scikit-learn, PyTorch), Jupyter, basic Flask APIs.</span></div>
+                        <div class="skill-item"><strong data-i18n="comp_cloud">Cloud &amp; MLOps:</strong> <span data-i18n="comp_cloud_desc">GCP (Vertex AI, Cloud Run, BigQuery), AWS (SageMaker, S3, EC2), Docker, Linux; early IaC.</span></div>
+                        <div class="skill-item"><strong data-i18n="comp_back">Backend &amp; Data:</strong> <span data-i18n="comp_back_desc">REST-style services, JSON data contracts, SQL basics, OpenTelemetry instrumentation, data pipelines mindset.</span></div>
+                        <div class="skill-item"><strong data-i18n="comp_ai">AI/GenAI:</strong> <span data-i18n="comp_ai_desc">LLMs, embeddings, prompt engineering, RAG, agentic frameworks (LangChain/LangGraph).</span></div>
+                        <div class="skill-item"><strong data-i18n="comp_prac">Practices:</strong> <span data-i18n="comp_prac_desc">Git/GitHub/GitLab, CI/CD, clean code, tracking, documentation, iterative cycles.</span></div>
                     </div>
 
                     <!-- Portrait Image 4- (Inserted between Core Competencies and Languages) -->
                     <div style="margin-bottom: var(--space-xl); border: 1px solid var(--accent-border); border-radius: var(--border-radius); background: var(--bg-surface); padding: 0.5rem;">
                         <img src="Images/4-.png" alt="Rodrigo Donoso Yáñez — AI/ML Systems Engineer" style="width: 100%; border-radius: 2px; display: block;">
                         <div style="display: flex; justify-content: space-between; align-items: center; padding-top: 0.5rem; font-size: 0.75rem; color: var(--text-secondary); text-transform: uppercase; letter-spacing: 0.05em;">
-                            <span>Production ML · Enterprise Data · Observability</span>
+                            <span data-i18n="res_img4_caption">Production ML · Enterprise Data · Observability</span>
                             <span style="color: var(--accent-primary);">2026</span>
                         </div>
                     </div>
@@ -236,7 +236,7 @@
         <!-- Page Foot Quote: J. Krishnamurti -->
         <section class="eng-quote-section" aria-label="Epigraph">
             <blockquote class="eng-quote-box">
-                <p class="eng-quote-text">&ldquo;Learning and freedom are always together.&rdquo;</p>
+                <p class="eng-quote-text" data-i18n="quote_resume_text">&ldquo;Learning and freedom are always together.&rdquo;</p>
                 <cite class="eng-quote-author" style="font-style: normal;">&mdash; J. Krishnamurti</cite>
             </blockquote>
         </section>
@@ -260,7 +260,7 @@
         </div>
         <div class="footer-bottom">
             <div class="container" style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-                <p>&copy; 2026 Rodrigo Donoso Yáñez | AI/ML Developer</p>
+                <p>&copy; 2026 Rodrigo Donoso Yáñez | <span data-i18n="footer_role">AI/ML Engineer</span></p>
                 <p data-i18n="footer_tagline">Building intelligent solutions for tomorrow</p>
             </div>
         </div>
@@ -275,7 +275,7 @@
             <h4 style="font-size: 1.1rem; margin-bottom: var(--space-sm); color: var(--text-primary); border-bottom: 1px solid var(--accent-border); padding-bottom: 0.5rem;" data-i18n="meta_interests">Main Interests</h4>
             <div class="badges" style="margin-bottom: var(--space-lg);">
                 <span class="badge" style="border-radius: 4px; border-color: var(--accent-border);" data-i18n="int_strat">Strategic Communication</span>
-                <span class="badge" style="border-radius: 4px; border-color: var(--accent-border);" data-i18n="int_journ">Journalism & Social Media</span>
+                <span class="badge" style="border-radius: 4px; border-color: var(--accent-border);" data-i18n="int_journ">Journalism &amp; Social Media</span>
                 <span class="badge" style="border-radius: 4px; border-color: var(--accent-border);" data-i18n="int_music">Music</span>
                 <span class="badge" style="border-radius: 4px; border-color: var(--accent-border);" data-i18n="int_mkt">Marketing</span>
                 <span class="badge" style="border-radius: 4px; border-color: var(--accent-primary);" data-i18n="int_genai">Generative AI</span>
@@ -317,7 +317,7 @@
         </div>
     </div>
 
-    <script src="js/lang.js"></script>
-    <script src="js/app.js"></script>
+    <script src="js/lang.js?v=2.1"></script>
+    <script src="js/app.js?v=2.1"></script>
 </body>
 </html>

@@ -56,6 +56,10 @@ document.addEventListener('DOMContentLoaded', () => {
                 el.setAttribute('href', window.i18n[lang][key]);
             }
         });
+
+        if (window.lucide) {
+            lucide.createIcons();
+        }
     }
 
     // 3. Sidebar Toggle Logic
