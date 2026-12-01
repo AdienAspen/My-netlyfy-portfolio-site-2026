@@ -630,9 +630,342 @@ footer { border-top: 1px solid var(--accent-border); background: var(--bg-surfac
     white-space: nowrap;
 }
 
+/* ==========================================================================
+   Resume: Verified Credentials & Specialized Training Section
+   ========================================================================== */
+.cred-section {
+    padding: var(--space-xl) 0 var(--space-xl);
+    border-top: 1px solid var(--accent-border);
+}
+
+.cred-preview-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    font-size: 0.72rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.09em;
+    color: var(--accent-primary);
+    background: var(--accent-muted);
+    border: 1px dashed var(--accent-border-strong);
+    padding: 0.25rem 0.65rem;
+    border-radius: var(--border-radius);
+    margin: var(--space-lg) 0 var(--space-md);
+}
+
+/* Shared Credential Icon Badge & Elements */
+.cred-icon-badge {
+    width: 34px;
+    height: 34px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--accent-muted);
+    border: 1px solid var(--accent-border-strong);
+    border-radius: var(--border-radius);
+    color: var(--accent-primary);
+    flex-shrink: 0;
+}
+
+.cred-icon-badge svg {
+    width: 17px;
+    height: 17px;
+}
+
+.cred-date {
+    font-size: 0.72rem;
+    font-weight: 600;
+    color: var(--accent-primary);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.cred-issuer {
+    font-size: 0.76rem;
+    color: var(--text-secondary);
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    font-weight: 600;
+}
+
+.cred-title {
+    font-size: 1rem;
+    color: var(--text-primary);
+    line-height: 1.3;
+    font-weight: 600;
+    margin: 0;
+}
+
+.cred-desc {
+    font-size: 0.86rem;
+    color: var(--text-secondary);
+    line-height: 1.55;
+    margin: 0;
+}
+
+.cred-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.35rem;
+}
+
+.cred-tag {
+    font-size: 0.7rem;
+    color: var(--text-secondary);
+    background: var(--bg-base);
+    border: 1px solid var(--accent-border);
+    padding: 0.14rem 0.45rem;
+    border-radius: 2px;
+    letter-spacing: 0.02em;
+}
+
+.cred-verify-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--text-primary);
+    transition: color 0.2s ease;
+    white-space: nowrap;
+}
+
+.cred-verify-link svg {
+    width: 13px;
+    height: 13px;
+    color: var(--accent-primary);
+    transition: transform 0.2s ease;
+}
+
+.cred-verify-link:hover {
+    color: var(--accent-primary);
+}
+
+.cred-verify-link:hover svg {
+    transform: translate(1px, -1px);
+}
+
+/* Option A: 4x1 Horizontal Band */
+.cred-grid-4x1 {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 0.9rem;
+}
+
+.cred-card-4x1 {
+    background: var(--bg-surface);
+    border: 1px solid var(--accent-border);
+    border-radius: var(--border-radius);
+    padding: 1.15rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.65rem;
+    transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.cred-card-4x1:hover {
+    border-color: var(--accent-primary);
+}
+
+.cred-card-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem;
+}
+
+.cred-card-footer {
+    margin-top: auto;
+    padding-top: 0.7rem;
+    border-top: 1px solid var(--accent-border);
+}
+
+/* Option B: 2x2 Flat Spec Matrix (Linear/Vercel Shared Borders) */
+.cred-matrix-2x2 {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1px;
+    background: var(--accent-border);
+    border: 1px solid var(--accent-border);
+    border-radius: var(--border-radius);
+    overflow: hidden;
+}
+
+.cred-cell-2x2 {
+    background: var(--bg-surface);
+    padding: 1.35rem 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    transition: background-color 0.2s ease;
+}
+
+.cred-cell-2x2:hover {
+    background: var(--bg-base);
+}
+
+.cred-cell-head {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.85rem;
+}
+
+.cred-cell-meta {
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+    flex: 1;
+}
+
+.cred-cell-topline {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+}
+
+.cred-cell-foot {
+    margin-top: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.65rem;
+    padding-top: 0.7rem;
+    border-top: 1px solid var(--accent-border);
+}
+
+/* Sub-block Level-3 Section Headers (Flagship Certifications / Micro-Credentials) */
+.cred-sub-header {
+    margin-top: var(--space-lg);
+    margin-bottom: var(--space-md);
+    padding-bottom: 0.45rem;
+    border-bottom: 1px solid var(--accent-border);
+}
+
+.cred-sub-header--ledger {
+    margin-top: var(--space-2xl);
+    margin-bottom: var(--space-sm);
+}
+
+.cred-sub-header h3 {
+    font-size: 0.92rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--text-primary);
+    font-weight: 600;
+    margin: 0;
+}
+
+.cred-ledger-group {
+    margin-top: 1.35rem;
+}
+
+.cred-ledger-group:first-of-type {
+    margin-top: 0.85rem;
+}
+
+.cred-ledger-group-title {
+    font-size: 0.74rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--text-secondary);
+    border-left: 2px solid var(--accent-primary);
+    padding-left: 0.55rem;
+    margin: 0 0 0.35rem 0;
+}
+
+.cred-ledger-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    column-gap: var(--space-xl);
+    row-gap: 0;
+}
+
+.cred-ledger-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+    padding: 0.52rem 0.4rem;
+    border-bottom: 1px solid var(--accent-border);
+    text-decoration: none;
+    transition: background-color 0.15s ease, border-color 0.15s ease;
+    min-width: 0;
+}
+
+.cred-ledger-row:hover {
+    background: var(--bg-surface);
+    border-bottom-color: var(--accent-border-strong);
+}
+
+.cred-ledger-left {
+    display: flex;
+    align-items: center;
+    gap: 0.55rem;
+    min-width: 0;
+}
+
+.cred-ledger-icon {
+    width: 14px;
+    height: 14px;
+    color: var(--accent-primary);
+    opacity: 1;
+    flex-shrink: 0;
+}
+
+.cred-ledger-name {
+    font-size: 0.82rem;
+    color: var(--text-primary);
+    font-weight: 500;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.cred-ledger-right {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    flex-shrink: 0;
+}
+
+.cred-ledger-meta {
+    font-size: 0.73rem;
+    color: var(--text-secondary);
+    letter-spacing: 0.02em;
+    white-space: nowrap;
+}
+
+.cred-ledger-ext {
+    width: 13px;
+    height: 13px;
+    color: var(--text-secondary);
+    opacity: 0.55;
+    flex-shrink: 0;
+    transition: color 0.15s ease, opacity 0.15s ease, transform 0.15s ease;
+}
+
+.cred-ledger-row:hover .cred-ledger-ext {
+    color: var(--accent-primary);
+    opacity: 1;
+    transform: translate(1px, -1px);
+}
+
+@media (max-width: 1080px) {
+    .cred-grid-4x1 {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
 /* Responsive adjustments */
 @media (max-width: 900px) {
-    .split-50-50, .split-3-col, .eng-project-row, .eng-flat-matrix, .hero-split-asymmetric, .eng-flat-2col, .eng-pub-row {
+    .split-50-50, .split-3-col, .eng-project-row, .eng-flat-matrix, .hero-split-asymmetric, .eng-flat-2col, .eng-pub-row, .cred-matrix-2x2, .cred-ledger-grid {
         grid-template-columns: 1fr;
     }
     .eng-meta-col, .eng-pub-meta {
@@ -646,5 +979,11 @@ footer { border-top: 1px solid var(--accent-border); background: var(--bg-surfac
     }
     .hero-actions {
         justify-content: center;
+    }
+}
+
+@media (max-width: 600px) {
+    .cred-grid-4x1 {
+        grid-template-columns: 1fr;
     }
 }

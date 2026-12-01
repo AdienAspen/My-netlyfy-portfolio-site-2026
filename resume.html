@@ -6,7 +6,9 @@
     <title>Resume | Rodrigo Donoso Yáñez</title>
     <!-- Phosphor Icons -->
     <script src="https://unpkg.com/@phosphor-icons/web"></script>
-    <link rel="stylesheet" href="styles/main.css?v=2.1">
+    <!-- Lucide Icons (shadcn/ui icon system) -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="styles/main.css?v=2.2">
     <style>
         .timeline-item { position: relative; padding-left: 1.5rem; margin-bottom: var(--space-lg); border-left: 2px solid var(--accent-border); }
         .timeline-item::before { content: ''; position: absolute; left: -6px; top: 0; width: 10px; height: 10px; border-radius: 50%; background: var(--accent-primary); }
@@ -178,6 +180,11 @@
                     <h3 class="resume-section-title"><i class="ph ph-graduation-cap"></i> <span data-i18n="res_edu">Education &amp; Certifications</span></h3>
                     <div class="timeline" style="margin-bottom: var(--space-xl);">
                         <div class="timeline-item">
+                            <span class="timeline-date" data-i18n="date_sep_nov_26">Sep 2026 – Nov 2026 | Remote</span>
+                            <h4 class="timeline-role" data-i18n="edu_ml">Machine Learning Specialization</h4>
+                            <div class="timeline-company" data-i18n="edu_ml_comp">IBM-Academy / Coursera - Professional Certificate</div>
+                        </div>
+                        <div class="timeline-item">
                             <span class="timeline-date" data-i18n="date_micro_25_26">2025 – 2026 | Micro-Credentials</span>
                             <h4 class="timeline-role" data-i18n="edu_0">Cloud Native, Streaming &amp; Observability Series</h4>
                             <div class="timeline-company" data-i18n="edu_0_comp">Linux Foundation (NCFC, SRE, CI/CD, OpenTelemetry) · Confluent/IBM (Apache Kafka &amp; Flink) · Microsoft Learn (Applied AI on Azure)</div>
@@ -231,6 +238,452 @@
                 </div>
 
             </div>
+        </section>
+
+        <!-- Verified Credentials & Specialized Training -->
+        <section class="cred-section" id="verified-credentials">
+            <div class="eng-kicker">
+                <span data-i18n="cred_kicker">Academic &amp; Professional Depth</span>
+            </div>
+            <div class="eng-section-bar" style="padding-top: 0;">
+                <h2 style="font-size: clamp(1.5rem, 2.8vw, 2rem); margin: 0;" data-i18n="cred_title">Verified Credentials &amp; Specialized Training</h2>
+            </div>
+
+            <!-- Sub-block A: Flagship Certifications (4x1 Horizontal Band) -->
+            <div class="cred-sub-header">
+                <h3 data-i18n="cred_sub_flagship">Flagship Certifications</h3>
+            </div>
+            <div class="cred-grid-4x1">
+                <!-- Flagship 1: IBM Machine Learning -->
+                <article class="cred-card-4x1">
+                    <div class="cred-card-top">
+                        <span class="cred-icon-badge"><i data-lucide="shield-check"></i></span>
+                        <span class="cred-date" data-i18n="cred_1_date">Sep – Nov 2026</span>
+                    </div>
+                    <div class="cred-issuer" data-i18n="cred_1_issuer">IBM · Coursera (6 Courses)</div>
+                    <h3 class="cred-title" data-i18n="cred_1_title">IBM Machine Learning Professional Certificate</h3>
+                    <div class="cred-tags">
+                        <span class="cred-tag">Supervised &amp; Unsupervised</span>
+                        <span class="cred-tag">Deep Learning</span>
+                        <span class="cred-tag">RL</span>
+                        <span class="cred-tag">Time Series</span>
+                        <span class="cred-tag">Survival Analysis</span>
+                    </div>
+                    <div class="cred-card-footer">
+                        <a href="https://coursera.org/share/06c0d9b615e0537be41a1df17271dc0f" target="_blank" rel="noopener noreferrer" class="cred-verify-link">
+                            <span data-i18n="cred_verify">Verify Credential</span>
+                            <i data-lucide="arrow-up-right"></i>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Flagship 2: IBM GenAI Engineering -->
+                <article class="cred-card-4x1">
+                    <div class="cred-card-top">
+                        <span class="cred-icon-badge"><i data-lucide="shield-check"></i></span>
+                        <span class="cred-date" data-i18n="cred_2_date">Mar – Jun 2025</span>
+                    </div>
+                    <div class="cred-issuer" data-i18n="cred_2_issuer">IBM · Coursera</div>
+                    <h3 class="cred-title" data-i18n="cred_2_title">IBM Generative AI Engineering Specialization</h3>
+                    <div class="cred-tags">
+                        <span class="cred-tag">LLMs &amp; Transformers</span>
+                        <span class="cred-tag">RAG</span>
+                        <span class="cred-tag">Fine-Tuning</span>
+                        <span class="cred-tag">PyTorch / Keras</span>
+                    </div>
+                    <div class="cred-card-footer">
+                        <a href="https://coursera.org/share/aa12ddf4e971d79b1c93dea87cdd2cf8" target="_blank" rel="noopener noreferrer" class="cred-verify-link">
+                            <span data-i18n="cred_verify">Verify Credential</span>
+                            <i data-lucide="arrow-up-right"></i>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Flagship 3: Linux Foundation LFS162 (DevOps & SRE) -->
+                <article class="cred-card-4x1">
+                    <div class="cred-card-top">
+                        <span class="cred-icon-badge"><i data-lucide="shield-check"></i></span>
+                        <span class="cred-date" data-i18n="cred_3_date">2025 – 2026</span>
+                    </div>
+                    <div class="cred-issuer" data-i18n="cred_3_issuer">The Linux Foundation · Credly</div>
+                    <h3 class="cred-title" data-i18n="cred_3_title">LFS162: Introduction to DevOps &amp; Site Reliability Engineering</h3>
+                    <div class="cred-tags">
+                        <span class="cred-tag">DevOps &amp; SRE</span>
+                        <span class="cred-tag">CI/CD</span>
+                        <span class="cred-tag">IaC</span>
+                        <span class="cred-tag">Observability</span>
+                        <span class="cred-tag">Cloud &amp; K8s</span>
+                    </div>
+                    <div class="cred-card-footer">
+                        <a href="https://www.credly.com/badges/e2082bda-5433-49e9-b8e8-12f35e2ad9c3" target="_blank" rel="noopener noreferrer" class="cred-verify-link">
+                            <span data-i18n="cred_verify">Verify Credential</span>
+                            <i data-lucide="arrow-up-right"></i>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Flagship 4: Linux Foundation LFS158 (Kubernetes) -->
+                <article class="cred-card-4x1">
+                    <div class="cred-card-top">
+                        <span class="cred-icon-badge"><i data-lucide="shield-check"></i></span>
+                        <span class="cred-date" data-i18n="cred_4_date">2025 – 2026</span>
+                    </div>
+                    <div class="cred-issuer" data-i18n="cred_4_issuer">The Linux Foundation · Credly</div>
+                    <h3 class="cred-title" data-i18n="cred_4_title">LFS158: Introduction to Kubernetes</h3>
+                    <div class="cred-tags">
+                        <span class="cred-tag">Kubernetes</span>
+                        <span class="cred-tag">Orchestration</span>
+                        <span class="cred-tag">Microservices</span>
+                        <span class="cred-tag">Volumes &amp; Networking</span>
+                        <span class="cred-tag">Minikube</span>
+                    </div>
+                    <div class="cred-card-footer">
+                        <a href="https://www.credly.com/badges/81cf18f0-6302-4212-9480-338e81f36153" target="_blank" rel="noopener noreferrer" class="cred-verify-link">
+                            <span data-i18n="cred_verify">Verify Credential</span>
+                            <i data-lucide="arrow-up-right"></i>
+                        </a>
+                    </div>
+                </article>
+            </div>
+
+            <!-- ARCHIVED ALTERNATIVE (COMMENTED OUT FOR FUTURE RECYCLING): 2x2 FLAT SPEC MATRIX
+            <div class="cred-matrix-2x2">
+                <article class="cred-cell-2x2">
+                    <div class="cred-cell-head">
+                        <span class="cred-icon-badge"><i data-lucide="shield-check"></i></span>
+                        <div class="cred-cell-meta">
+                            <div class="cred-cell-topline">
+                                <span class="cred-issuer" data-i18n="cred_1_issuer">IBM · Coursera (6 Courses)</span>
+                                <span class="cred-date" data-i18n="cred_1_date">Sep – Nov 2026</span>
+                            </div>
+                            <h3 class="cred-title" data-i18n="cred_1_title">IBM Machine Learning Professional Certificate</h3>
+                        </div>
+                    </div>
+                    <p class="cred-desc" data-i18n="cred_1_desc">Six-course theoretical and applied ML specialization covering supervised and unsupervised learning, deep learning, reinforcement learning, time series analysis, and survival analysis.</p>
+                    <div class="cred-cell-foot">
+                        <div class="cred-tags">
+                            <span class="cred-tag">Supervised / Unsupervised</span>
+                            <span class="cred-tag">Deep Learning</span>
+                            <span class="cred-tag">RL</span>
+                            <span class="cred-tag">Time Series</span>
+                            <span class="cred-tag">Survival Analysis</span>
+                        </div>
+                        <a href="https://coursera.org/share/06c0d9b615e0537be41a1df17271dc0f" target="_blank" rel="noopener noreferrer" class="cred-verify-link">
+                            <span data-i18n="cred_verify">Verify Credential</span>
+                            <i data-lucide="arrow-up-right"></i>
+                        </a>
+                    </div>
+                </article>
+
+                <article class="cred-cell-2x2">
+                    <div class="cred-cell-head">
+                        <span class="cred-icon-badge"><i data-lucide="shield-check"></i></span>
+                        <div class="cred-cell-meta">
+                            <div class="cred-cell-topline">
+                                <span class="cred-issuer" data-i18n="cred_2_issuer">IBM · Coursera</span>
+                                <span class="cred-date" data-i18n="cred_2_date">Mar – Jun 2025</span>
+                            </div>
+                            <h3 class="cred-title" data-i18n="cred_2_title">IBM Generative AI Engineering Specialization</h3>
+                        </div>
+                    </div>
+                    <p class="cred-desc" data-i18n="cred_2_desc">End-to-end generative AI engineering covering transformer architectures, LLM fine-tuning, RAG pipelines, LangChain agents, PyTorch/Keras modeling, and Flask API deployment.</p>
+                    <div class="cred-cell-foot">
+                        <div class="cred-tags">
+                            <span class="cred-tag">LLMs &amp; Transformers</span>
+                            <span class="cred-tag">RAG</span>
+                            <span class="cred-tag">Fine-Tuning</span>
+                            <span class="cred-tag">PyTorch / Keras</span>
+                        </div>
+                        <a href="#verify-genai" class="cred-verify-link">
+                            <span data-i18n="cred_verify">Verify Credential</span>
+                            <i data-lucide="arrow-up-right"></i>
+                        </a>
+                    </div>
+                </article>
+
+                <article class="cred-cell-2x2">
+                    <div class="cred-cell-head">
+                        <span class="cred-icon-badge"><i data-lucide="shield-check"></i></span>
+                        <div class="cred-cell-meta">
+                            <div class="cred-cell-topline">
+                                <span class="cred-issuer" data-i18n="cred_3_issuer">Placeholder · Institution III</span>
+                                <span class="cred-date" data-i18n="cred_3_date">2025 – 2026</span>
+                            </div>
+                            <h3 class="cred-title" data-i18n="cred_3_title">Lorem Ipsum Systems Architecture Certificate</h3>
+                        </div>
+                    </div>
+                    <p class="cred-desc" data-i18n="cred_3_desc">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua ut enim ad minim veniam.</p>
+                    <div class="cred-cell-foot">
+                        <div class="cred-tags">
+                            <span class="cred-tag">Lorem Ipsum</span>
+                            <span class="cred-tag">Dolor Sit</span>
+                            <span class="cred-tag">Consectetur</span>
+                            <span class="cred-tag">Adipiscing</span>
+                        </div>
+                        <a href="#verify-placeholder-3" class="cred-verify-link">
+                            <span data-i18n="cred_verify">Verify Credential</span>
+                            <i data-lucide="arrow-up-right"></i>
+                        </a>
+                    </div>
+                </article>
+
+                <article class="cred-cell-2x2">
+                    <div class="cred-cell-head">
+                        <span class="cred-icon-badge"><i data-lucide="shield-check"></i></span>
+                        <div class="cred-cell-meta">
+                            <div class="cred-cell-topline">
+                                <span class="cred-issuer" data-i18n="cred_4_issuer">Placeholder · Institution IV</span>
+                                <span class="cred-date" data-i18n="cred_4_date">2025 – 2026</span>
+                            </div>
+                            <h3 class="cred-title" data-i18n="cred_4_title">Dolor Sit Amet Applied Data Specialization</h3>
+                        </div>
+                    </div>
+                    <p class="cred-desc" data-i18n="cred_4_desc">Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat duis aute irure dolor in reprehenderit.</p>
+                    <div class="cred-cell-foot">
+                        <div class="cred-tags">
+                            <span class="cred-tag">Eiusmod Tempor</span>
+                            <span class="cred-tag">Incididunt</span>
+                            <span class="cred-tag">Magna Aliqua</span>
+                        </div>
+                        <a href="#verify-placeholder-4" class="cred-verify-link">
+                            <span data-i18n="cred_verify">Verify Credential</span>
+                            <i data-lucide="arrow-up-right"></i>
+                        </a>
+                    </div>
+                </article>
+            </div>
+            -->
+
+            <!-- Sub-block B: Micro-Credentials (Compact Quiet Technical Ledger) -->
+            <div class="cred-sub-header cred-sub-header--ledger">
+                <h3 data-i18n="cred_sub_micro">Micro-Credentials</h3>
+            </div>
+
+            <!-- Group 1: Generative AI, LLMs & Agentic Systems -->
+            <div class="cred-ledger-group">
+                <h4 class="cred-ledger-group-title" data-i18n="cred_grp_genai">Generative AI, LLMs &amp; Agentic Systems</h4>
+                <div class="cred-ledger-grid">
+                    <a href="#mc-genai-rag-langchain" class="cred-ledger-row">
+                        <span class="cred-ledger-left">
+                            <i data-lucide="award" class="cred-ledger-icon"></i>
+                            <span class="cred-ledger-name">Fundamentals of AI Agents Using RAG and LangChain</span>
+                        </span>
+                        <span class="cred-ledger-right">
+                            <span class="cred-ledger-meta">IBM · Coursera</span>
+                            <i data-lucide="arrow-up-right" class="cred-ledger-ext"></i>
+                        </span>
+                    </a>
+                    <a href="#mc-genai-adv-finetuning" class="cred-ledger-row">
+                        <span class="cred-ledger-left">
+                            <i data-lucide="award" class="cred-ledger-icon"></i>
+                            <span class="cred-ledger-name">Generative AI: Advanced Fine-Tuning for LLMs</span>
+                        </span>
+                        <span class="cred-ledger-right">
+                            <span class="cred-ledger-meta">IBM · Coursera</span>
+                            <i data-lucide="arrow-up-right" class="cred-ledger-ext"></i>
+                        </span>
+                    </a>
+                    <a href="#mc-genai-eng-transformers" class="cred-ledger-row">
+                        <span class="cred-ledger-left">
+                            <i data-lucide="award" class="cred-ledger-icon"></i>
+                            <span class="cred-ledger-name">Generative AI Engineering &amp; Fine-Tuning Transformers</span>
+                        </span>
+                        <span class="cred-ledger-right">
+                            <span class="cred-ledger-meta">IBM · Coursera</span>
+                            <i data-lucide="arrow-up-right" class="cred-ledger-ext"></i>
+                        </span>
+                    </a>
+                    <a href="#mc-genai-lang-modeling" class="cred-ledger-row">
+                        <span class="cred-ledger-left">
+                            <i data-lucide="award" class="cred-ledger-icon"></i>
+                            <span class="cred-ledger-name">Generative AI Language Modeling with Transformers</span>
+                        </span>
+                        <span class="cred-ledger-right">
+                            <span class="cred-ledger-meta">IBM · Coursera</span>
+                            <i data-lucide="arrow-up-right" class="cred-ledger-ext"></i>
+                        </span>
+                    </a>
+                    <a href="#mc-genai-foundational-nlp" class="cred-ledger-row">
+                        <span class="cred-ledger-left">
+                            <i data-lucide="award" class="cred-ledger-icon"></i>
+                            <span class="cred-ledger-name">Generative AI Foundational Models for NLP &amp; Language</span>
+                        </span>
+                        <span class="cred-ledger-right">
+                            <span class="cred-ledger-meta">IBM · Coursera</span>
+                            <i data-lucide="arrow-up-right" class="cred-ledger-ext"></i>
+                        </span>
+                    </a>
+                    <a href="#mc-genai-llms-arch" class="cred-ledger-row">
+                        <span class="cred-ledger-left">
+                            <i data-lucide="award" class="cred-ledger-icon"></i>
+                            <span class="cred-ledger-name">Generative AI &amp; LLMs: Architecture and Data Preparation</span>
+                        </span>
+                        <span class="cred-ledger-right">
+                            <span class="cred-ledger-meta">IBM · Coursera</span>
+                            <i data-lucide="arrow-up-right" class="cred-ledger-ext"></i>
+                        </span>
+                    </a>
+                    <a href="#mc-genai-prompt-basics" class="cred-ledger-row">
+                        <span class="cred-ledger-left">
+                            <i data-lucide="award" class="cred-ledger-icon"></i>
+                            <span class="cred-ledger-name">Generative AI: Prompt Engineering Basics</span>
+                        </span>
+                        <span class="cred-ledger-right">
+                            <span class="cred-ledger-meta">IBM · Coursera</span>
+                            <i data-lucide="arrow-up-right" class="cred-ledger-ext"></i>
+                        </span>
+                    </a>
+                    <a href="#mc-genai-intro-apps" class="cred-ledger-row">
+                        <span class="cred-ledger-left">
+                            <i data-lucide="award" class="cred-ledger-icon"></i>
+                            <span class="cred-ledger-name">Generative AI: Introduction and Applications</span>
+                        </span>
+                        <span class="cred-ledger-right">
+                            <span class="cred-ledger-meta">IBM · Coursera</span>
+                            <i data-lucide="arrow-up-right" class="cred-ledger-ext"></i>
+                        </span>
+                    </a>
+                    <a href="#mc-genai-apps-python" class="cred-ledger-row">
+                        <span class="cred-ledger-left">
+                            <i data-lucide="award" class="cred-ledger-icon"></i>
+                            <span class="cred-ledger-name">Building Generative AI-Powered Applications with Python</span>
+                        </span>
+                        <span class="cred-ledger-right">
+                            <span class="cred-ledger-meta">IBM · Coursera</span>
+                            <i data-lucide="arrow-up-right" class="cred-ledger-ext"></i>
+                        </span>
+                    </a>
+                    <a href="#mc-ai-apps-flask" class="cred-ledger-row">
+                        <span class="cred-ledger-left">
+                            <i data-lucide="award" class="cred-ledger-icon"></i>
+                            <span class="cred-ledger-name">Developing AI Applications with Python and Flask</span>
+                        </span>
+                        <span class="cred-ledger-right">
+                            <span class="cred-ledger-meta">IBM · Coursera</span>
+                            <i data-lucide="arrow-up-right" class="cred-ledger-ext"></i>
+                        </span>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Group 2: Machine Learning, Deep Learning & Data Foundations -->
+            <div class="cred-ledger-group">
+                <h4 class="cred-ledger-group-title" data-i18n="cred_grp_ml">Machine Learning, Deep Learning &amp; Data Foundations</h4>
+                <div class="cred-ledger-grid">
+                    <a href="#mc-dl-keras" class="cred-ledger-row">
+                        <span class="cred-ledger-left">
+                            <i data-lucide="award" class="cred-ledger-icon"></i>
+                            <span class="cred-ledger-name">Introduction to Deep Learning &amp; Neural Networks with Keras</span>
+                        </span>
+                        <span class="cred-ledger-right">
+                            <span class="cred-ledger-meta">IBM · Coursera</span>
+                            <i data-lucide="arrow-up-right" class="cred-ledger-ext"></i>
+                        </span>
+                    </a>
+                    <a href="#mc-data-analysis-py" class="cred-ledger-row">
+                        <span class="cred-ledger-left">
+                            <i data-lucide="award" class="cred-ledger-icon"></i>
+                            <span class="cred-ledger-name">Data Analysis with Python</span>
+                        </span>
+                        <span class="cred-ledger-right">
+                            <span class="cred-ledger-meta">IBM · Coursera</span>
+                            <i data-lucide="arrow-up-right" class="cred-ledger-ext"></i>
+                        </span>
+                    </a>
+                    <a href="#mc-python-ai-dev" class="cred-ledger-row">
+                        <span class="cred-ledger-left">
+                            <i data-lucide="award" class="cred-ledger-icon"></i>
+                            <span class="cred-ledger-name">Python for Data Science, AI &amp; Development</span>
+                        </span>
+                        <span class="cred-ledger-right">
+                            <span class="cred-ledger-meta">IBM · Coursera</span>
+                            <i data-lucide="arrow-up-right" class="cred-ledger-ext"></i>
+                        </span>
+                    </a>
+                    <a href="#mc-intro-ai" class="cred-ledger-row">
+                        <span class="cred-ledger-left">
+                            <i data-lucide="award" class="cred-ledger-icon"></i>
+                            <span class="cred-ledger-name">Introduction to Artificial Intelligence</span>
+                        </span>
+                        <span class="cred-ledger-right">
+                            <span class="cred-ledger-meta">IBM · Coursera</span>
+                            <i data-lucide="arrow-up-right" class="cred-ledger-ext"></i>
+                        </span>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Group 3: Streaming, Cloud Native & Observability -->
+            <div class="cred-ledger-group">
+                <h4 class="cred-ledger-group-title" data-i18n="cred_grp_stream">Streaming, Cloud Native &amp; Observability</h4>
+                <div class="cred-ledger-grid">
+                    <a href="#mc-confluent-kafka" class="cred-ledger-row">
+                        <span class="cred-ledger-left">
+                            <i data-lucide="award" class="cred-ledger-icon"></i>
+                            <span class="cred-ledger-name">Apache Kafka Fundamentals</span>
+                        </span>
+                        <span class="cred-ledger-right">
+                            <span class="cred-ledger-meta">Confluent</span>
+                            <i data-lucide="arrow-up-right" class="cred-ledger-ext"></i>
+                        </span>
+                    </a>
+                    <a href="#mc-confluent-flink" class="cred-ledger-row">
+                        <span class="cred-ledger-left">
+                            <i data-lucide="award" class="cred-ledger-icon"></i>
+                            <span class="cred-ledger-name">Apache Flink Stream Processing</span>
+                        </span>
+                        <span class="cred-ledger-right">
+                            <span class="cred-ledger-meta">Confluent</span>
+                            <i data-lucide="arrow-up-right" class="cred-ledger-ext"></i>
+                        </span>
+                    </a>
+                    <a href="https://www.credly.com/badges/f69e79bd-15ec-41f0-acef-cbdff323be25" target="_blank" rel="noopener noreferrer" class="cred-ledger-row">
+                        <span class="cred-ledger-left">
+                            <i data-lucide="award" class="cred-ledger-icon"></i>
+                            <span class="cred-ledger-name">LFS148: Getting Started with OpenTelemetry</span>
+                        </span>
+                        <span class="cred-ledger-right">
+                            <span class="cred-ledger-meta">The Linux Foundation · Credly</span>
+                            <i data-lucide="arrow-up-right" class="cred-ledger-ext"></i>
+                        </span>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Group 4: Web Development & Full-Stack Foundations -->
+            <div class="cred-ledger-group">
+                <h4 class="cred-ledger-group-title" data-i18n="cred_grp_web">Web Development &amp; Full-Stack Foundations</h4>
+                <div class="cred-ledger-grid">
+                    <a href="#mc-codecademy-js" class="cred-ledger-row">
+                        <span class="cred-ledger-left">
+                            <i data-lucide="award" class="cred-ledger-icon"></i>
+                            <span class="cred-ledger-name">Complete JavaScript</span>
+                        </span>
+                        <span class="cred-ledger-right">
+                            <span class="cred-ledger-meta">Codecademy · Nov 2024</span>
+                            <i data-lucide="arrow-up-right" class="cred-ledger-ext"></i>
+                        </span>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Group 5: Applied Cloud AI & Azure (Commented for production until Microsoft Learn modules are added)
+            <div class="cred-ledger-group">
+                <h4 class="cred-ledger-group-title" data-i18n="cred_grp_azure">Applied Cloud AI &amp; Azure</h4>
+                <div class="cred-ledger-grid">
+                    <a href="#mc-mslearn-01" class="cred-ledger-row">
+                        <span class="cred-ledger-left">
+                            <i data-lucide="award" class="cred-ledger-icon"></i>
+                            <span class="cred-ledger-name">Microsoft Learn — Azure AI Modules</span>
+                        </span>
+                        <span class="cred-ledger-right">
+                            <span class="cred-ledger-meta">Microsoft Learn</span>
+                            <i data-lucide="arrow-up-right" class="cred-ledger-ext"></i>
+                        </span>
+                    </a>
+                </div>
+            </div>
+            -->
         </section>
 
         <!-- Page Foot Quote: J. Krishnamurti -->
@@ -317,7 +770,7 @@
         </div>
     </div>
 
-    <script src="js/lang.js?v=2.1"></script>
-    <script src="js/app.js?v=2.1"></script>
+    <script src="js/lang.js?v=2.2"></script>
+    <script src="js/app.js?v=2.2"></script>
 </body>
 </html>
